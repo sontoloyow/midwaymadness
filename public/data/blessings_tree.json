@@ -1,0 +1,4160 @@
+{
+  "max_points": 80,
+  "level_base_cost_cogs": 20,
+  "level_cost_per_level_cogs": 2,
+  "party_bonus_pct_per_member": 5,
+  "hero_unlocks": [
+    {
+      "hero_id": "npc_dota_hero_kez",
+      "short_name": "kez",
+      "name_ru": "Kez",
+      "name_en": "Kez",
+      "name_zh": "凯",
+      "name_es": "Kez",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Kez",
+      "name_pt": "Kez",
+      "name_th": "Kez"
+    },
+    {
+      "hero_id": "npc_dota_hero_muerta",
+      "short_name": "muerta",
+      "name_ru": "Muerta",
+      "name_en": "Muerta",
+      "name_zh": "琼英碧灵",
+      "name_es": "Muerta",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Muerta",
+      "name_pt": "Muerta",
+      "name_th": "Muerta"
+    },
+    {
+      "hero_id": "npc_dota_hero_mirana",
+      "short_name": "mirana",
+      "name_ru": "Mirana",
+      "name_en": "Mirana",
+      "name_zh": "米拉娜",
+      "name_es": "Mirana",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Mirana",
+      "name_pt": "Mirana",
+      "name_th": "Mirana"
+    },
+    {
+      "hero_id": "npc_dota_hero_troll_warlord",
+      "short_name": "troll_warlord",
+      "name_ru": "Troll Warlord",
+      "name_en": "Troll Warlord",
+      "name_zh": "巨魔战将",
+      "name_es": "Troll Warlord",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Troll Warlord",
+      "name_pt": "Troll Warlord",
+      "name_th": "Troll Warlord"
+    },
+    {
+      "hero_id": "npc_dota_hero_snapfire",
+      "short_name": "snapfire",
+      "name_ru": "Snapfire",
+      "name_en": "Snapfire",
+      "name_zh": "电炎绝手",
+      "name_es": "Snapfire",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Snapfire",
+      "name_pt": "Snapfire",
+      "name_th": "Snapfire"
+    },
+    {
+      "hero_id": "npc_dota_hero_techies",
+      "short_name": "techies",
+      "name_ru": "Techies",
+      "name_en": "Techies",
+      "name_zh": "工程师",
+      "name_es": "Techies",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Techies",
+      "name_pt": "Techies",
+      "name_th": "Techies"
+    },
+    {
+      "hero_id": "npc_dota_hero_venomancer",
+      "short_name": "venomancer",
+      "name_ru": "Venomancer",
+      "name_en": "Venomancer",
+      "name_zh": "剧毒术士",
+      "name_es": "Venomancer",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Venomancer",
+      "name_pt": "Venomancer",
+      "name_th": "Venomancer"
+    },
+    {
+      "hero_id": "npc_dota_hero_invoker",
+      "short_name": "invoker",
+      "name_ru": "Invoker",
+      "name_en": "Invoker",
+      "name_zh": "祈求者",
+      "name_es": "Invoker",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Invoker",
+      "name_pt": "Invoker",
+      "name_th": "Invoker"
+    },
+    {
+      "hero_id": "npc_dota_hero_marci",
+      "short_name": "marci",
+      "name_ru": "Marci",
+      "name_en": "Marci",
+      "name_zh": "玛西",
+      "name_es": "Marci",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Marci",
+      "name_pt": "Marci",
+      "name_th": "Marci"
+    },
+    {
+      "hero_id": "npc_dota_hero_sniper",
+      "short_name": "sniper",
+      "name_ru": "Sniper",
+      "name_en": "Sniper",
+      "name_zh": "狙击手",
+      "name_es": "Sniper",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Sniper",
+      "name_pt": "Sniper",
+      "name_th": "Sniper"
+    },
+    {
+      "hero_id": "npc_dota_hero_void_spirit",
+      "short_name": "void_spirit",
+      "name_ru": "Void Spirit",
+      "name_en": "Void Spirit",
+      "name_zh": "虚无之灵",
+      "name_es": "Void Spirit",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Void Spirit",
+      "name_pt": "Void Spirit",
+      "name_th": "Void Spirit"
+    },
+    {
+      "hero_id": "npc_dota_hero_axe",
+      "short_name": "axe",
+      "name_ru": "Axe",
+      "name_en": "Axe",
+      "name_zh": "斧王",
+      "name_es": "Axe",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Axe",
+      "name_pt": "Axe",
+      "name_th": "Axe"
+    },
+    {
+      "hero_id": "npc_dota_hero_largo",
+      "short_name": "largo",
+      "name_ru": "Largo",
+      "name_en": "Largo",
+      "name_zh": "朗戈",
+      "name_es": "Largo",
+      "cost_cogs": 100,
+      "requires_chapter_2": false,
+      "name_de": "Largo",
+      "name_pt": "Largo",
+      "name_th": "Largo"
+    },
+    {
+      "hero_id": "npc_dota_hero_ursa",
+      "short_name": "ursa",
+      "name_ru": "Ursa",
+      "name_en": "Ursa",
+      "name_zh": "熊战士",
+      "name_es": "Ursa",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Ursa",
+      "name_pt": "Ursa",
+      "name_th": "Ursa"
+    },
+    {
+      "hero_id": "npc_dota_hero_dazzle",
+      "short_name": "dazzle",
+      "name_ru": "Dazzle",
+      "name_en": "Dazzle",
+      "name_zh": "戴泽",
+      "name_es": "Dazzle",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Dazzle",
+      "name_pt": "Dazzle",
+      "name_th": "Dazzle"
+    },
+    {
+      "hero_id": "npc_dota_hero_spirit_breaker",
+      "short_name": "spirit_breaker",
+      "name_ru": "Spirit Breaker",
+      "name_en": "Spirit Breaker",
+      "name_zh": "裂魂人",
+      "name_es": "Spirit Breaker",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Spirit Breaker",
+      "name_pt": "Spirit Breaker",
+      "name_th": "Spirit Breaker"
+    },
+    {
+      "hero_id": "npc_dota_hero_arc_warden",
+      "short_name": "arc_warden",
+      "name_ru": "Arc Warden",
+      "name_en": "Arc Warden",
+      "name_zh": "天穹守望者",
+      "name_es": "Arc Warden",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Arc Warden",
+      "name_pt": "Arc Warden",
+      "name_th": "Arc Warden"
+    },
+    {
+      "hero_id": "npc_dota_hero_oracle",
+      "short_name": "oracle",
+      "name_ru": "Oracle",
+      "name_en": "Oracle",
+      "name_zh": "神谕者",
+      "name_es": "Oracle",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Oracle",
+      "name_pt": "Oracle",
+      "name_th": "Oracle"
+    },
+    {
+      "hero_id": "npc_dota_hero_keeper_of_the_light",
+      "short_name": "keeper_of_the_light",
+      "name_ru": "Keeper of the Light",
+      "name_en": "Keeper of the Light",
+      "name_zh": "光之守卫",
+      "name_es": "Keeper of the Light",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Keeper of the Light",
+      "name_pt": "Keeper of the Light",
+      "name_th": "Keeper of the Light"
+    },
+    {
+      "hero_id": "npc_dota_hero_windrunner",
+      "short_name": "windrunner",
+      "name_ru": "Windranger",
+      "name_en": "Windranger",
+      "name_zh": "风行者",
+      "name_es": "Windranger",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Windranger",
+      "name_pt": "Windranger",
+      "name_th": "Windranger"
+    },
+    {
+      "hero_id": "npc_dota_hero_mars",
+      "short_name": "mars",
+      "name_ru": "Mars",
+      "name_en": "Mars",
+      "name_zh": "玛尔斯",
+      "name_es": "Mars",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Mars",
+      "name_pt": "Mars",
+      "name_th": "Mars"
+    },
+    {
+      "hero_id": "npc_dota_hero_dawnbreaker",
+      "short_name": "dawnbreaker",
+      "name_ru": "Dawnbreaker",
+      "name_en": "Dawnbreaker",
+      "name_zh": "破晓辰星",
+      "name_es": "Dawnbreaker",
+      "cost_cogs": 100,
+      "requires_chapter_2": true,
+      "name_de": "Dawnbreaker",
+      "name_pt": "Dawnbreaker",
+      "name_th": "Dawnbreaker"
+    }
+  ],
+  "blessing_types": {
+    "bonus_starting_gold": {
+      "id": 7,
+      "name_ru": "Стартовое золото",
+      "name_en": "Starting Gold",
+      "name_zh": "初始金钱",
+      "name_es": "Oro inicial",
+      "description_template_ru": "+{s:instance_amount} к золоту в начале каждой игры.",
+      "description_template_en": "Start each run with {s:instance_amount} additional gold.",
+      "description_template_zh": "每局开始时拥有{s:instance_amount}额外金钱。",
+      "description_template_es": "Empieza cada partida con {s:instance_amount} de oro adicional.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/starting_gold.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_StartingGold": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Ouro inicial",
+      "name_th": "โกลด์เริ่มต้น",
+      "name_de": "Anfängliches Gold",
+      "description_template_de": "Beginne jeden Durchlauf mit {s:instance_amount} zusätzlichem Gold.",
+      "description_template_pt": "Comece cada partida com {s:instance_amount} de ouro adicional.",
+      "description_template_th": "เริ่มแต่ละรอบด้วยโกลด์เพิ่มเติม {s:instance_amount}"
+    },
+    "shop_reroll_cost": {
+      "id": 8,
+      "name_ru": "Замены дешевле",
+      "name_en": "Cheaper Rerolls",
+      "name_zh": "刷新降价",
+      "name_es": "Renovaciones más baratas",
+      "description_template_ru": "Замены товаров в лавке стоят на {s:instance_amount}% дешевле.",
+      "description_template_en": "Shop rerolls cost {s:instance_amount}% less.",
+      "description_template_zh": "刷新商店的花费减少{s:instance_amount}%。",
+      "description_template_es": "Las renovaciones de tienda cuestan un {s:instance_amount} % menos.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/cheaper_rerolls.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_ShopRerollCostReduction": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Renovações Acessíveis",
+      "name_th": "สุ่มใหม่ราคาถูกลง",
+      "name_de": "Günstigere Neuwürfe",
+      "description_template_de": "Neuwürfe im Laden kosten {s:instance_amount}% weniger.",
+      "description_template_pt": "Renovações da loja custam {s:instance_amount}% menos.",
+      "description_template_th": "การสุ่มร้านค้าใหม่มีราคาถูกลง {s:instance_amount}%"
+    },
+    "shop_free_reroll": {
+      "id": 3,
+      "name_ru": "Бесплатная замена",
+      "name_en": "Free Reroll",
+      "name_zh": "免费刷新",
+      "name_es": "Renovación gratis",
+      "description_template_ru": "{s:instance_amount} {instance_amount_count, plural, one{бесплатная замена} few{бесплатные замены} other{бесплатных замен}} товаров в лавке на каждую игру.",
+      "description_template_en": "Gain {s:instance_amount} free shop {instance_amount_count, plural, one{reroll} other{rerolls}} per run.",
+      "description_template_zh": "每局获得{s:instance_amount}次商店免费{instance_amount_count, plural, one{刷新} other{刷新}}。",
+      "description_template_es": "Obtén {s:instance_amount} {instance_amount_count, plural, one{renovación gratis} other{renovaciones gratis}} de la tienda gratis por partida.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/free_reroll.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_ShopFreeRerollsPerGame": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Renovação Gratuita",
+      "name_th": "สุ่มใหม่ฟรี",
+      "name_de": "Kostenlose Neuwürfe",
+      "description_template_de": "Erhalte {s:instance_amount} {instance_amount_count, plural, one{kostenlosen Neuwurf} other{kostenlose Neuwürfe}} im Laden pro Durchlauf.",
+      "description_template_pt": "Ganhe {s:instance_amount} {instance_amount_count, plural, one{renovação gratuita} other{renovações gratuitas}} da loja por partida.",
+      "description_template_th": "รับสิทธิ์สุ่มร้านค้าใหม่ฟรี {s:instance_amount} {instance_amount_count, plural, one{ครั้ง} other{ครั้ง}}ต่อรอบ"
+    },
+    "shop_discount_amount": {
+      "id": 9,
+      "name_ru": "Скидки крупнее",
+      "name_en": "Bigger Discounts",
+      "name_zh": "更大折扣",
+      "name_es": "Mayores descuentos",
+      "description_template_ru": "Увеличивает скидки в лавке ещё на {s:instance_amount}%.",
+      "description_template_en": "Discounted shop items are an additional {s:instance_amount}% off.",
+      "description_template_zh": "商店中的折扣物品额外享受{s:instance_amount}%的折扣。",
+      "description_template_es": "Los objetos con descuento de la tienda tienen una rebaja adicional del {s:instance_amount} %.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/bigger_discounts.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_ShopDiscountAmount": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Descontos Maiores",
+      "name_th": "ส่วนลดที่มากขึ้น",
+      "name_de": "Größere Rabatte",
+      "description_template_de": "Reduzierte Gegenstände im Laden sind zusätzlich {s:instance_amount}% günstiger.",
+      "description_template_pt": "Itens com desconto na loja têm mais {s:instance_amount}% de desconto.",
+      "description_template_th": "ไอเท็มลดราคาในร้านค้าลดราคาเพิ่มอีก {s:instance_amount}%"
+    },
+    "shop_discount_item": {
+      "id": 17,
+      "name_ru": "Больше скидок",
+      "name_en": "More Discounts",
+      "name_zh": "更多折扣",
+      "name_es": "Más descuentos",
+      "description_template_ru": "Шанс в {s:instance_amount}% получить на одну скидку больше при замене товаров в лавке.",
+      "description_template_en": "{s:instance_amount}% chance for each shop roll to discount an additional item.",
+      "description_template_zh": "每次商店刷新时，有{s:instance_amount}%的几率额外使一件物品打折。",
+      "description_template_es": "Cada renovación de la tienda tiene una probabilidad del {s:instance_amount} % de ofrecer un objeto adicional con descuento.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/more_discounts.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_DiscountedItemChance": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Mais Descontos",
+      "name_th": "ส่วนลดที่บ่อยขึ้น",
+      "name_de": "Mehr Rabatte",
+      "description_template_de": "{s:instance_amount}% Chance bei jedem Ladenangebot, einen zusätzlichen Gegenstand zu reduzieren.",
+      "description_template_pt": "{s:instance_amount}% de chance de cada renovação da loja dar desconto em um item adicional.",
+      "description_template_th": "มีโอกาส {s:instance_amount}% ที่การสุ่มร้านค้าแต่ละครั้งจะลดราคาไอเท็มเพิ่มอีก 1 ชิ้น"
+    },
+    "life_cost": {
+      "id": 15,
+      "name_ru": "Жизни дешевле",
+      "name_en": "Cheaper Lives",
+      "name_zh": "生命降价",
+      "name_es": "Vidas más baratas",
+      "description_template_ru": "Жизни в лавке стоят на {s:instance_amount}% дешевле.",
+      "description_template_en": "Lives cost {s:instance_amount}% less.",
+      "description_template_zh": "生命的花费减少{s:instance_amount}%。",
+      "description_template_es": "Las vidas cuestan un {s:instance_amount} % menos.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/cheaper_lives.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_LifeCostReduction": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "❤ Acessível",
+      "name_th": "ชีวิตราคาถูกลง",
+      "name_de": "Günstigere Leben",
+      "description_template_de": "Leben kosten {s:instance_amount}% weniger.",
+      "description_template_pt": "Vidas custam {s:instance_amount}% menos.",
+      "description_template_th": "ชีวิตมีราคาถูกลง {s:instance_amount}%"
+    },
+    "augment_cost": {
+      "id": 12,
+      "name_ru": "Примочки дешевле",
+      "name_en": "Cheaper Augments",
+      "name_zh": "强化降价",
+      "name_es": "Aumentos más baratos",
+      "description_template_ru": "Примочки в лавке стоят на {s:instance_amount}% дешевле.",
+      "description_template_en": "Augments in the shop cost {s:instance_amount}% less gold.",
+      "description_template_zh": "商店中的强化的花费金钱减少{s:instance_amount}%。",
+      "description_template_es": "Los aumentos de la tienda cuestan un {s:instance_amount} % menos de oro.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/cheaper_augments.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_EnchantmentScrollDiscount": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Aprimoramentos Acessíveis",
+      "name_th": "ส่วนเสริมราคาถูกลง",
+      "name_de": "Günstigere Verbesserungen",
+      "description_template_de": "Erweiterungen im Laden kosten {s:instance_amount}% weniger Gold.",
+      "description_template_pt": "Aprimoramentos na loja custam {s:instance_amount}% menos ouro.",
+      "description_template_th": "ส่วนเสริมในร้านค้าใช้โกลด์น้อยลง {s:instance_amount}%"
+    },
+    "augment_frequency": {
+      "id": 45,
+      "name_ru": "Дополнительные примочки",
+      "name_en": "Extra Augments",
+      "name_zh": "额外强化",
+      "name_es": "Aumentos adicionales",
+      "description_template_ru": "При замене товаров в лавке появится ещё {s:instance_amount} {instance_amount_count, plural, one{базовый предмет} few{базовых предмета} other{базовых предметов}} с примочкой.",
+      "description_template_en": "Shop rolls {s:instance_amount} additional {instance_amount_count, plural, one{item component} other{item components}} with an Augment.",
+      "description_template_zh": "商店额外刷新{s:instance_amount}个拥有强化的{instance_amount_count, plural, one{物品配件} other{物品配件}}。",
+      "description_template_es": "Las renovaciones de la tienda ofrecen {s:instance_amount} {instance_amount_count, plural, one{componente} other{componentes}} de objetos adicionales con un aumento.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/extra_augments.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_AugmentFrequency": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Aprimoramentos Adicionais",
+      "name_th": "ส่วนเสริมเพิ่มเติม",
+      "name_de": "Zusätzliche Verbesserungen",
+      "description_template_de": "Der Laden bietet {s:instance_amount} {instance_amount_count, plural, one{zusätzliche Gegenstandskomponente} other{zusätzliche Gegenstandskomponenten}} mit einer Erweiterung an.",
+      "description_template_pt": "A loja oferece {s:instance_amount} {instance_amount_count, plural, one{componente de item adicional} other{componentes de item adicionais}} com um Aprimoramento.",
+      "description_template_th": "ร้านค้าจะสุ่ม{instance_amount_count, plural, one{ชิ้นส่วนไอเท็ม} other{ชิ้นส่วนไอเท็ม}}ที่มีส่วนเสริมเพิ่มอีก {s:instance_amount} ชิ้น"
+    },
+    "legendary_augment_chance": {
+      "id": 16,
+      "name_ru": "Легендарные примочки",
+      "name_en": "Legendary Augments",
+      "name_zh": "传奇强化",
+      "name_es": "Aumentos legendarios",
+      "description_template_ru": "Удваивает шанс найти примочку легендарной редкости.",
+      "description_template_en": "Doubles chance for Augments to be Legendary.",
+      "description_template_zh": "强化变为传奇的几率翻倍。",
+      "description_template_es": "Las probabilidades de que los aumentos sean legendarios se duplican.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/legendary_augments.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_LegendaryAffixChance": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Aprimoramentos Lendários",
+      "description_template_pt": "Dobra a chance de obter aprimoramentos lendários.",
+      "name_th": "ส่วนเสริมระดับตำนาน",
+      "description_template_th": "เพิ่มโอกาสที่ส่วนเสริมจะเป็นระดับตำนานเป็น 2 เท่า",
+      "name_de": "Legendäre Verbesserungen",
+      "description_template_de": "Verdoppelt die Chance, dass Verbesserungen legendär sind."
+    },
+    "luck_increase": {
+      "id": 46,
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_template_ru": "{instance_cost, plural, one {Больше удачи.} few {Ещё больше удачи.} many {Ещё больше удачи.} =1{Больше удачи.} other{Ещё больше удачи.}}",
+      "description_template_en": "{instance_cost, plural, =1{More luck.} other{Even more luck.}}",
+      "description_template_zh": "{instance_cost, plural, =1{更多运气。} other{还要更多的运气。}}",
+      "description_template_es": "{instance_cost, plural, =1{Más suerte.} other{Aún más suerte.}}",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/lucky_charm.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_Luck": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Amuleto da Sorte",
+      "description_template_pt": "{instance_cost, plural, one{Mais sorte.} other{Ainda mais sorte.}}",
+      "name_th": "เครื่องรางนำโชค",
+      "description_template_th": "{instance_cost, plural, =1{โชคดียิ่งขึ้น} other{โชคดียิ่งขึ้นกว่าเดิมอีก}}",
+      "name_de": "Glücksbringer",
+      "description_template_de": "{instance_cost, plural, =1{Mehr Glück.} other{Noch mehr Glück.}}"
+    },
+    "limited_time_offer_slot": {
+      "id": 14,
+      "name_ru": "Ограниченное предложение",
+      "name_en": "Extra Limited Offer",
+      "name_zh": "额外限时优惠",
+      "name_es": "Oferta limitada adicional",
+      "description_template_ru": "В лавке появляется ещё одно ограниченное предложение.",
+      "description_template_en": "The shop offers one additional Limited Offer.",
+      "description_template_zh": "商店额外提供一个限时优惠。",
+      "description_template_es": "La tienda tiene una oferta limitada adicional.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/extra_limited_offer.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_LimitedTimeOfferSlot": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Nova Oferta Limitada",
+      "description_template_pt": "A loja oferece uma oferta limitada adicional.",
+      "name_th": "ข้อเสนอในระยะเวลาจำกัดเพิ่มเติม",
+      "description_template_th": "ร้านค้าจะมีข้อเสนอในระยะเวลาจำกัดเพิ่มอีก 1 รายการ",
+      "name_de": "Zusätzliches limitiertes Angebot",
+      "description_template_de": "Der Shop bietet ein zusätzliches, limitiertes Angebot an."
+    },
+    "shop_item_slot": {
+      "id": 4,
+      "name_ru": "Ячейка в лавке",
+      "name_en": "Extra Shop Slot",
+      "name_zh": "额外商店栏位",
+      "name_es": "Espacio de la tienda adicional",
+      "description_template_ru": "В лавке появляется ещё один предмет.",
+      "description_template_en": "The shop offers one additional item.",
+      "description_template_zh": "商店额外提供一件物品。",
+      "description_template_es": "La tienda ofrece un objeto adicional.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/extra_shop_slot.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_ShopItemSlot": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Espaço Adicional na Loja",
+      "description_template_pt": "A loja oferece um item adicional.",
+      "name_th": "ช่องร้านค้าเพิ่มเติม",
+      "description_template_th": "ร้านค้าจะมีไอเท็มเพิ่มอีก 1 ชิ้น",
+      "name_de": "Zusätzlicher Platz im Shop",
+      "description_template_de": "Der Shop bietet einen zusätzlichen Gegenstand an."
+    },
+    "max_health_per_level": {
+      "id": 18,
+      "name_ru": "Жизненная сила",
+      "name_en": "Vitality",
+      "name_zh": "活力",
+      "name_es": "Vitalidad",
+      "description_template_ru": "+{s:instance_amount} к максимальному здоровью за уровень.",
+      "description_template_en": "+{s:instance_amount} max health per level.",
+      "description_template_zh": "+{s:instance_amount} 每级最大生命值。",
+      "description_template_es": "+{s:instance_amount} de salud máx. por nivel.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/vitality.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_HealthPerLevel": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Vitalidade",
+      "name_th": "พลังชีวิต",
+      "name_de": "Vitalität",
+      "description_template_de": "+{s:instance_amount} max. Leben pro Stufe.",
+      "description_template_pt": "+{s:instance_amount} de vida máxima por nível.",
+      "description_template_th": "+{s:instance_amount} พลังชีวิตสูงสุดต่อเลเวล"
+    },
+    "max_mana_per_level": {
+      "id": 21,
+      "name_ru": "Энергия",
+      "name_en": "Energy",
+      "name_zh": "能量",
+      "name_es": "Energía",
+      "description_template_ru": "+{s:instance_amount} к максимальной мане за уровень.",
+      "description_template_en": "+{s:instance_amount} max mana per level.",
+      "description_template_zh": "+{s:instance_amount} 每级最大魔法值。",
+      "description_template_es": "+{s:instance_amount} de maná máx. por nivel.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/energy.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_ManaPerLevel": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Energia",
+      "name_th": "พลังงาน",
+      "name_de": "Energie",
+      "description_template_de": "+{s:instance_amount} max. Mana pro Stufe.",
+      "description_template_pt": "+{s:instance_amount} de mana máxima por nível.",
+      "description_template_th": "+{s:instance_amount} มานาสูงสุดต่อเลเวล"
+    },
+    "potion_effectiveness": {
+      "id": 23,
+      "name_ru": "Заряженные зелья",
+      "name_en": "Potent Potions",
+      "name_zh": "强效药剂",
+      "name_es": "Pociones potentes",
+      "description_template_ru": "Зелья на {s:instance_amount}% эффективнее.",
+      "description_template_en": "Potions are {s:instance_amount}% more effective.",
+      "description_template_zh": "药水效果提升{s:instance_amount}%。",
+      "description_template_es": "Las pociones son un {s:instance_amount} % más eficaces.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/potent_potions.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_PotionEffectiveness": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Poções Potentes",
+      "name_th": "ยาฤทธิ์แรง",
+      "name_de": "Mächtige Tränke",
+      "description_template_de": "Tränke sind {s:instance_amount}% effektiver.",
+      "description_template_pt": "Poções são {s:instance_amount}% mais eficazes.",
+      "description_template_th": "ยามีประสิทธิภาพเพิ่มขึ้น {s:instance_amount}%"
+    },
+    "bonus_armor": {
+      "id": 24,
+      "name_ru": "Броня",
+      "name_en": "Armor",
+      "name_zh": "战甲",
+      "name_es": "Armadura",
+      "description_template_ru": "+{s:instance_amount} к броне.",
+      "description_template_en": "+{s:instance_amount} armor.",
+      "description_template_zh": "+{s:instance_amount} 护甲。",
+      "description_template_es": "+{s:instance_amount} de armadura.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/armor.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS": 1.0
+        }
+      },
+      "name_pt": "Armadura",
+      "name_th": "เกราะป้องกัน",
+      "name_de": "Rüstung",
+      "description_template_de": "+{s:instance_amount} Rüstung.",
+      "description_template_pt": "+{s:instance_amount} de armadura.",
+      "description_template_th": "+{s:instance_amount} เกราะป้องกัน"
+    },
+    "bonus_magic_resistance": {
+      "id": 26,
+      "name_ru": "Сопротивление магии",
+      "name_en": "Magic Resistance",
+      "name_zh": "魔法抗性",
+      "name_es": "Resistencia a la magia",
+      "description_template_ru": "+{s:instance_amount}% к сопротивлению магии.",
+      "description_template_en": "+{s:instance_amount}% magic resistance.",
+      "description_template_zh": "+{s:instance_amount}% 魔法抗性。",
+      "description_template_es": "+{s:instance_amount} % de resistencia mágica.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/magic_resist.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_MAGICAL_RESISTANCE_DIRECT_MODIFICATION": 1.0
+        }
+      },
+      "name_pt": "Resistência Mágica",
+      "name_th": "ความต้านทานเวทมนตร์",
+      "name_de": "Magieresistenz",
+      "description_template_de": "+{s:instance_amount}% Magieresistenz.",
+      "description_template_pt": "+{s:instance_amount}% de resistência mágica.",
+      "description_template_th": "+{s:instance_amount}% ความต้านทานเวทมนตร์"
+    },
+    "revive_invulnerability": {
+      "id": 30,
+      "name_ru": "Безопасное воскрешение",
+      "name_en": "Safe Revival",
+      "name_zh": "安全复活",
+      "name_es": "Reaparición segura",
+      "description_template_ru": "Бессмертие после воскрешения длится на {s:instance_amount} сек. дольше.",
+      "description_template_en": "Stay invulnerable for {s:instance_amount} additional {instance_amount_count, plural, one{second} other{seconds}} after reviving.",
+      "description_template_zh": "复活后额外保持无敌{s:instance_amount}{instance_amount_count, plural, one{秒} other{秒}}。",
+      "description_template_es": "Permanece invulnerable durante {s:instance_amount} {instance_amount_count, plural, one{segundo} other{segundos}} después de reaparecer.",
+      "icon": "file://{images}/items/black_king_bar.png",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_RespawnInvulnerabilityTime": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Renascimento Seguro",
+      "name_th": "ฟื้นคืนชีพอย่างปลอดภัย",
+      "name_de": "Sichere Wiederbelebung",
+      "description_template_de": "Bleibe nach dem Wiederbeleben {s:instance_amount} zusätzliche {instance_amount_count, plural, one{Sekunde} other{Sekunden}} unverwundbar.",
+      "description_template_pt": "Fique invulnerável por mais {s:instance_amount} {instance_amount_count, plural, one{segundo} other{segundos}} após reviver.",
+      "description_template_th": "คงสถานะอมตะนานขึ้นอีก {s:instance_amount} {instance_amount_count, plural, one{วินาที} other{วินาที}}หลังจากฟื้นคืนชีพ"
+    },
+    "revive_knockback": {
+      "id": 47,
+      "name_ru": "Сила возрождения",
+      "name_en": "Repelling Revival",
+      "name_zh": "复活击退",
+      "name_es": "Reaparación repelente",
+      "description_template_ru": "Возрождение отбрасывает находящихся рядом врагов.",
+      "description_template_en": "Knock back nearby enemies when you revive.",
+      "description_template_zh": "复活时击退附近敌人",
+      "description_template_es": "Haz retroceder a enemigos cercanos al reaparecer.",
+      "icon": "file://{images}/items/force_staff.png",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_RespawnKnockback": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Renascimento Repelente",
+      "description_template_pt": "Arremessa inimigos próximos para trás ao reviver.",
+      "name_th": "ฟื้นคืนชีพแบบผลักศัตรู",
+      "description_template_th": "ผลักศัตรูที่อยู่ใกล้เคียงให้กระเด็นเมื่อคุณฟื้นคืนชีพ",
+      "name_de": "Fortstoßende Wiederbelebung",
+      "description_template_de": "Stößt Gegner in der Nähe bei der Wiederbelebung zurück."
+    },
+    "starting_life": {
+      "id": 27,
+      "name_ru": "Дополнительная жизнь",
+      "name_en": "Extra Life",
+      "name_zh": "额外生命",
+      "name_es": "Vida extra",
+      "description_template_ru": "+{s:instance_amount} {instance_amount_count, plural, one{жизнь} few {жизни} other{жизней}} в начале каждой игры.",
+      "description_template_en": "Start each run with {s:instance_amount} additional {instance_amount_count, plural, one{life} other{lives}}.",
+      "description_template_zh": "每次挑战开始时拥有{s:instance_amount}条额外{instance_amount_count, plural, one{生命} other{生命}}。",
+      "description_template_es": "Empieza cada partida con {s:instance_amount} vida {instance_amount_count, plural, one{adicional} other{adicionales}}.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/extra_life.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_StartingLife": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "❤ Adicional",
+      "name_th": "ชีวิตเพิ่มเติม",
+      "name_de": "Zusätzliche Leben",
+      "description_template_de": "Beginne jeden Durchlauf mit {s:instance_amount} {instance_amount_count, plural, one{zusätzlichen Leben} other{zusätzlichen Leben}}.",
+      "description_template_pt": "Comece cada partida com {s:instance_amount} {instance_amount_count, plural, one{vida adicional} other{vidas adicionais}}.",
+      "description_template_th": "เริ่มแต่ละรอบด้วย{instance_amount_count, plural, one{ชีวิต} other{ชีวิต}}เพิ่มเติม {s:instance_amount} ชีวิต"
+    },
+    "bonus_movement_speed": {
+      "id": 28,
+      "name_ru": "Проворство",
+      "name_en": "Swiftness",
+      "name_zh": "迅捷",
+      "name_es": "Rapidez",
+      "description_template_ru": "+{s:instance_amount} к скорости передвижения.",
+      "description_template_en": "+{s:instance_amount} movement speed.",
+      "description_template_zh": "+{s:instance_amount} 移动速度。",
+      "description_template_es": "+{s:instance_amount} de velocidad de movimiento.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/swiftness.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT": 1.0
+        }
+      },
+      "name_pt": "Rapidez",
+      "name_th": "ความว่องไว",
+      "name_de": "Schnelligkeit",
+      "description_template_de": "+{s:instance_amount} Bewegungstempo.",
+      "description_template_pt": "+{s:instance_amount} de velocidade de movimento.",
+      "description_template_th": "+{s:instance_amount} ความเร็วในการเคลื่อนที่"
+    },
+    "bonus_movement_speed_pct": {
+      "id": 29,
+      "name_ru": "Больше проворства",
+      "name_en": "Greater Swiftness",
+      "name_zh": "强力迅捷",
+      "name_es": "Más rapidez",
+      "description_template_ru": "+{s:instance_amount}% к скорости передвижения.",
+      "description_template_en": "+{s:instance_amount}% movement speed.",
+      "description_template_zh": "+{s:instance_amount}% 移动速度。",
+      "description_template_es": "+{s:instance_amount} % de velocidad de movimiento.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/greater_swiftness.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE": 1.0
+        }
+      },
+      "name_pt": "Grande Rapidez",
+      "name_th": "ความว่องไวขั้นสูง",
+      "name_de": "Größere Schnelligkeit",
+      "description_template_de": "+{s:instance_amount}% Bewegungstempo.",
+      "description_template_pt": "+{s:instance_amount}% de velocidade de movimento.",
+      "description_template_th": "+{s:instance_amount}% ความเร็วในการเคลื่อนที่"
+    },
+    "max_life": {
+      "id": 31,
+      "name_ru": "Максимум жизней",
+      "name_en": "Max Life",
+      "name_zh": "最大生命数",
+      "name_es": "Vida máx.",
+      "description_template_ru": "+{s:instance_amount} к максимуму жизней.",
+      "description_template_en": "+{s:instance_amount} max {instance_amount_count, plural, one{life} other{lives}}.",
+      "description_template_zh": "+{s:instance_amount} 最高{instance_amount_count, plural, one{生命} other{生命}}。",
+      "description_template_es": "+{s:instance_amount} vida {instance_amount_count, plural, one{máxima} other{máximas}}.",
+      "icon": "file://{images}/items/aegis.png",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_MaxLife": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "❤ Máximo",
+      "name_th": "จำนวนชีวิตสูงสุด",
+      "name_de": "Max. Leben",
+      "description_template_de": "+{s:instance_amount} max. {instance_amount_count, plural, one{Leben} other{Leben}}.",
+      "description_template_pt": "+{s:instance_amount} de {instance_amount_count, plural, one{vida máxima} other{vidas máximas}}.",
+      "description_template_th": "+{s:instance_amount} {instance_amount_count, plural, one{ชีวิตสูงสุด} other{ชีวิตสูงสุด}}"
+    },
+    "bonus_primary_stat": {
+      "id": 32,
+      "name_ru": "Атрибуты",
+      "name_en": "Attributes",
+      "name_zh": "属性",
+      "name_es": "Atributos",
+      "description_template_ru": "+{s:instance_amount} к основному атрибуту, или втрое меньше к каждому атрибуту для универсальных героев.",
+      "description_template_en": "+{s:instance_amount} to your primary attribute, or a third as much to all attributes for Universal heroes.",
+      "description_template_zh": "+{s:instance_amount} 主属性，全才英雄则是所有属性各获得其三分之一。",
+      "description_template_es": "+{s:instance_amount} de tu atributo principal o un tercio de esa cantidad de todos los atributos para los héroes universales.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/attributes.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_PrimaryStat": 1.0,
+          "EDarkCarnivalGameModeAttribute_AllStats": 0.33333334
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Atributos",
+      "name_th": "ค่าสถานะ",
+      "name_de": "Attribute",
+      "description_template_de": "+{s:instance_amount} auf dein Primärattribut oder ein Drittel davon auf alle Attribute für Universal-Helden.",
+      "description_template_pt": "+{s:instance_amount} no seu atributo primário, ou um terço disso em todos os atributos para heróis Universais.",
+      "description_template_th": "+{s:instance_amount} ค่าสถานะหลัก หรือหนึ่งในสามของค่าดังกล่าวให้กับค่าสถานะทั้งหมดสำหรับฮีโร่สาย Universal"
+    },
+    "bonus_primary_stat_per_level": {
+      "id": 33,
+      "name_ru": "Рост атрибутов",
+      "name_en": "Growing Attributes",
+      "name_zh": "成长属性",
+      "name_es": "Atributos crecientes",
+      "description_template_ru": "+{s:instance_amount} к приросту основного атрибута за уровень, или втрое меньше к приросту каждого атрибута для универсальных героев.",
+      "description_template_en": "+{s:instance_amount} to your primary attribute per level, or a third as much to all attributes for Universal heroes.",
+      "description_template_zh": "每级+{s:instance_amount} 主属性，全才英雄则是所有属性各获得其三分之一。",
+      "description_template_es": "+{s:instance_amount} de tu atributo principal por nivel o un tercio de esa cantidad de todos los atributos para los héroes universales.",
+      "icon": "file://{images}/primary_attribute_icons/primary_attribute_icon_all.psd",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_PrimaryStatPerLevel": 1.0,
+          "EDarkCarnivalGameModeAttribute_AllStatsPerLevel": 0.33333334
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Atributos Crescentes",
+      "name_th": "ค่าสถานะที่เพิ่มขึ้นเรื่อยๆ",
+      "name_de": "Zunehmende Attribute",
+      "description_template_de": "+{s:instance_amount} auf dein Primärattribut pro Stufe oder ein Drittel davon auf alle Attribute für Universal-Helden.",
+      "description_template_pt": "+{s:instance_amount} no seu atributo primário por nível, ou um terço disso em todos os atributos para heróis Universais.",
+      "description_template_th": "+{s:instance_amount} ค่าสถานะหลักต่อเลเวล หรือหนึ่งในสามของค่าดังกล่าวให้กับค่าสถานะทั้งหมดสำหรับฮีโร่สาย Universal"
+    },
+    "bonus_attack_speed": {
+      "id": 34,
+      "name_ru": "Скорость атаки",
+      "name_en": "Attack Speed",
+      "name_zh": "攻击速度",
+      "name_es": "Velocidad de ataque",
+      "description_template_ru": "+{s:instance_amount} к скорости атаки.",
+      "description_template_en": "+{s:instance_amount} attack speed.",
+      "description_template_zh": "+{s:instance_amount} 攻击速度。",
+      "description_template_es": "+{s:instance_amount} de velocidad de ataque.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/attack_speed.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT": 1.0
+        }
+      },
+      "name_pt": "Velocidade de Ataque",
+      "name_th": "ความเร็วในการโจมตี",
+      "name_de": "Angriffstempo",
+      "description_template_de": "+{s:instance_amount} Angriffstempo.",
+      "description_template_pt": "+{s:instance_amount} de velocidade de ataque.",
+      "description_template_th": "+{s:instance_amount} ความเร็วในการโจมตี"
+    },
+    "bonus_attack_speed_pct": {
+      "id": 35,
+      "name_ru": "Больше скорости атаки",
+      "name_en": "Greater Attack Speed",
+      "name_zh": "强力攻击速度",
+      "name_es": "Más velocidad de ataque",
+      "description_template_ru": "+{s:instance_amount}% к скорости атаки.",
+      "description_template_en": "+{s:instance_amount}% attack speed.",
+      "description_template_zh": "+{s:instance_amount}% 攻击速度。",
+      "description_template_es": "+{s:instance_amount} % de velocidad de ataque.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/greater_attack_speed.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE": 1.0
+        }
+      },
+      "name_pt": "Grande Velocidade de Ataque",
+      "name_th": "ความเร็วในการโจมตีขั้นสูง",
+      "name_de": "Größeres Angriffstempo",
+      "description_template_de": "+{s:instance_amount}% Angriffstempo.",
+      "description_template_pt": "+{s:instance_amount}% de velocidade de ataque.",
+      "description_template_th": "+{s:instance_amount}% ความเร็วในการโจมตี"
+    },
+    "bonus_cast_range": {
+      "id": 40,
+      "name_ru": "Дальность заклинаний",
+      "name_en": "Cast Range",
+      "name_zh": "施法距离",
+      "name_es": "Alcance de lanzamiento",
+      "description_template_ru": "+{s:instance_amount} к дальности заклинаний.",
+      "description_template_en": "+{s:instance_amount} cast range.",
+      "description_template_zh": "+{s:instance_amount} 施法距离。",
+      "description_template_es": "+{s:instance_amount} de alcance de lanzamiento.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/cast_range.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_CAST_RANGE_BONUS_STACKING": 1.0
+        }
+      },
+      "name_pt": "Alcance de Uso",
+      "name_th": "ระยะร่าย",
+      "name_de": "Zauberreichweite",
+      "description_template_de": "+{s:instance_amount} Zauberreichweite.",
+      "description_template_pt": "+{s:instance_amount} de alcance de uso.",
+      "description_template_th": "+{s:instance_amount} ระยะร่าย"
+    },
+    "bonus_attack_range": {
+      "id": 36,
+      "name_ru": "Дальность атаки",
+      "name_en": "Attack Range",
+      "name_zh": "攻击距离",
+      "name_es": "Alcance de ataque",
+      "description_template_ru": "+{s:instance_amount} к дальности атаки. Герои ближнего боя получают половину.",
+      "description_template_en": "+{s:instance_amount} attack range. Melee heroes gain half.",
+      "description_template_zh": "+{s:instance_amount} 攻击距离。近战英雄获得一半。",
+      "description_template_es": "+{s:instance_amount} de alcance de lanzamiento. Héroes cuerpo a cuerpo obtienen la mitad.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/attack_range.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_ATTACK_RANGE_BONUS": 1.0
+        }
+      },
+      "name_pt": "Alcance de Ataque",
+      "name_th": "ระยะการโจมตี",
+      "name_de": "Angriffsreichweite",
+      "description_template_de": "+{s:instance_amount} Angriffsreichweite. Nahkampfhelden erhalten die Hälfte.",
+      "description_template_pt": "+{s:instance_amount} de alcance de ataque. Heróis corpo a corpo ganham metade.",
+      "description_template_th": "+{s:instance_amount} ระยะโจมตี ฮีโร่โจมตีระยะใกล้ได้รับครึ่งหนึ่ง"
+    },
+    "starting_enchantment_scroll": {
+      "id": 6,
+      "name_ru": "Стартовая примочка",
+      "name_en": "Starting Augment",
+      "name_zh": "初始强化",
+      "name_es": "Aumento inicial",
+      "description_template_ru": "Ваш герой начинает каждую игру со случайной обычной примочкой.",
+      "description_template_en": "Start each run with a random common Augment for your hero.",
+      "description_template_zh": "每次开局时，你的英雄随机获得一个普通强化。",
+      "description_template_es": "Empieza cada partida con un aumento común aleatorio para tu héroe.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/starting_augment.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_StartingEnchantmentScroll": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Aprimoramento Inicial",
+      "description_template_pt": "Começa cada partida com um aprimoramento comum aleatório para o seu herói.",
+      "name_th": "ส่วนเสริมเริ่มต้น",
+      "description_template_th": "เริ่ม​การ​เล่น​แต่ละ​รอบ​ด้วย​ส่วนเสริม​ระดับ​ธรรมดา​แบบ​สุ่ม​สำหรับ​ฮีโร่​ของ​คุณ",
+      "name_de": "Anfängliche Verbesserung",
+      "description_template_de": "Gewährt anfänglich bei jedem Durchgang eine zufällig ausgewählte, gewöhnliche Verbesserung für den eigenen Helden."
+    },
+    "starting_enchantment_scroll_upgrade": {
+      "id": 13,
+      "name_ru": "Улучшение стартовой примочки",
+      "name_en": "Starting Augment Upgrade",
+      "name_zh": "初始强化升级",
+      "name_es": "Mejora del aumento inicial",
+      "description_template_ru": "Ваша случайная стартовая примочка имеет следующий уровень редкости.",
+      "description_template_en": "Your random starting Augment is upgraded one rarity.",
+      "description_template_zh": "你的随机初始强化的稀有度提升一级。",
+      "description_template_es": "Tu aumento inicial aleatorio fue mejorado un nivel de rareza.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/starting_augment_upgrade.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_StartingEnchantmentScrollUpgrade": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Melhoria do Aprimoramento Inicial",
+      "description_template_pt": "O seu aprimoramento inicial aleatório vai uma raridade para cima.",
+      "name_th": "อัปเกรดส่วนเสริมเริ่มต้น",
+      "description_template_th": "ส่วนเสริม​เริ่มต้นแบบสุ่ม​ของ​คุณ​จะ​ได้รับ​การ​อัปเกรด​ความหา​ยาก 1 ระดับ",
+      "name_de": "Anfängliches Verbesserungs-Upgrade",
+      "description_template_de": "Die anfängliche zufällige Verbesserung wird um eine Seltenheitsstufe aufgewertet."
+    },
+    "bonus_spell_amp": {
+      "id": 41,
+      "name_ru": "Урон от заклинаний",
+      "name_en": "Spell Amplification",
+      "name_zh": "技能增强",
+      "name_es": "Otorga amplificaciones de hechizo.",
+      "description_template_ru": "+{s:instance_amount}% к урону от заклинаний.",
+      "description_template_en": "+{s:instance_amount}% spell amplification.",
+      "description_template_zh": "+{s:instance_amount}% 技能增强。",
+      "description_template_es": "+{s:instance_amount} % de amplificación de hechizo.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/spell_amp.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": 1.0
+        }
+      },
+      "name_pt": "Amplificação Arcana",
+      "name_th": "เพิ่มความเสียหายสกิล",
+      "name_de": "Zauberverstärkung",
+      "description_template_de": "+{s:instance_amount}% Zauberverstärkung.",
+      "description_template_pt": "+{s:instance_amount}% de amplificação arcana.",
+      "description_template_th": "+{s:instance_amount}% เพิ่มความแรงเวทมนตร์"
+    },
+    "bonus_lifesteal": {
+      "id": 42,
+      "name_ru": "Вампиризм",
+      "name_en": "Lifesteal",
+      "name_zh": "吸血",
+      "name_es": "Robo de vida",
+      "description_template_ru": "+{s:instance_amount}% к вампиризму.",
+      "description_template_en": "+{s:instance_amount}% lifesteal.",
+      "description_template_zh": "+{s:instance_amount}% 吸血。",
+      "description_template_es": "+{s:instance_amount} % de robo de vida.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/lifesteal.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_PHYSICAL_LIFESTEAL": 1.0
+        }
+      },
+      "name_pt": "Roubo de Vida",
+      "name_th": "ดูดพลังชีวิต",
+      "name_de": "Lebensraub",
+      "description_template_de": "+{s:instance_amount}% Lebensraub.",
+      "description_template_pt": "+{s:instance_amount}% de roubo de vida.",
+      "description_template_th": "+{s:instance_amount}% ดูดเลือด"
+    },
+    "revive_damage": {
+      "id": 48,
+      "name_ru": "Взрыв возрождения",
+      "name_en": "Explosive Revival",
+      "name_zh": "爆炸性复活",
+      "name_es": "Reaparición explosiva",
+      "description_template_ru": "Возрождение наносит {s:instance_amount} урона всем врагам поблизости.",
+      "description_template_en": "Deal {s:instance_amount} damage to nearby enemies when you revive.",
+      "description_template_zh": "复活时对附近的敌人造成{s:instance_amount}点伤害。",
+      "description_template_es": "Inflige {s:instance_amount} de daño a enemigos cercanos al reaparecer.",
+      "icon": "file://{images}/items/shivas_guard.png",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_RespawnDamage": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Renascimento Explosivo",
+      "name_th": "ฟื้นคืนชีพแบบระเบิด",
+      "name_de": "Explosive Wiederbelebung",
+      "description_template_de": "Füge nahen Gegnern beim Wiederbeleben {s:instance_amount} Schaden zu.",
+      "description_template_pt": "Causa {s:instance_amount} de dano a inimigos próximos ao reviver.",
+      "description_template_th": "สร้างความเสียหาย {s:instance_amount} หน่วยแก่ศัตรูใกล้เคียงเมื่อคุณฟื้นคืนชีพ"
+    },
+    "bonus_aoe": {
+      "id": 38,
+      "name_ru": "Радиус заклинаний",
+      "name_en": "Area of Effect",
+      "name_zh": "作用范围",
+      "name_es": "Área de efecto",
+      "description_template_ru": "+{s:instance_amount} к радиусу заклинаний.",
+      "description_template_en": "+{s:instance_amount} AoE bonus.",
+      "description_template_zh": "+{s:instance_amount} 作用范围加成。",
+      "description_template_es": "+{s:instance_amount} de área de efecto adicional.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/aoe.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_AOE_BONUS_CONSTANT_STACKING": 1.0
+        }
+      },
+      "name_pt": "Área de Efeito",
+      "name_th": "พื้นที่ส่งผล",
+      "name_de": "Wirkungsbereich",
+      "description_template_de": "+{s:instance_amount} Wirkungsbereich-Bonus.",
+      "description_template_pt": "+{s:instance_amount} de bônus de área de efeito.",
+      "description_template_th": "+{s:instance_amount} โบนัสพื้นที่ส่งผล"
+    },
+    "bonus_spell_lifesteal": {
+      "id": 43,
+      "name_ru": "Вампиризм заклинаниями",
+      "name_en": "Spell Lifesteal",
+      "name_zh": "技能吸血",
+      "name_es": "Robo de vida por hechizo",
+      "description_template_ru": "+{s:instance_amount}% к вампиризму заклинаниями.",
+      "description_template_en": "+{s:instance_amount}% spell lifesteal.",
+      "description_template_zh": "+{s:instance_amount}% 技能吸血。",
+      "description_template_es": "+{s:instance_amount} % de robo de vida por hechizo.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/spell_lifesteal.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_MAGICAL_LIFESTEAL": 1.0
+        }
+      },
+      "name_pt": "Roubo de Vida Arcano",
+      "name_th": "สกิลดูดพลังชีวิต",
+      "name_de": "Zauberlebensraub",
+      "description_template_de": "+{s:instance_amount}% Zauber-Lebensraub.",
+      "description_template_pt": "+{s:instance_amount}% de roubo de vida mágico.",
+      "description_template_th": "+{s:instance_amount}% ดูดเลือดจากเวทมนตร์"
+    },
+    "cooldown_reduction": {
+      "id": 49,
+      "name_ru": "Уменьшение перезарядок",
+      "name_en": "Cooldown Reduction",
+      "name_zh": "冷却时间减少",
+      "name_es": "Reducción de tiempo de recarga",
+      "description_template_ru": "+{s:instance_amount}% к уменьшению перезарядок.",
+      "description_template_en": "+{s:instance_amount}% cooldown reduction.",
+      "description_template_zh": "+{s:instance_amount}% 冷却时间减少。",
+      "description_template_es": "+{s:instance_amount} % de reducción de tiempo de recarga.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/cooldown_reduction.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_COOLDOWN_PERCENTAGE": 1.0
+        }
+      },
+      "name_pt": "Redução de Intervalo Entre Usos",
+      "name_th": "ลดคูลดาวน์",
+      "name_de": "Abklingzeitreduzierung",
+      "description_template_de": "+{s:instance_amount}% Abklingzeitverringerung.",
+      "description_template_pt": "+{s:instance_amount}% de redução de intervalo entre usos.",
+      "description_template_th": "+{s:instance_amount}% ลดคูลดาวน์"
+    },
+    "max_life_starting_life": {
+      "id": 50,
+      "name_ru": "Повышенный запас жизней",
+      "name_en": "Extra Max Life",
+      "name_zh": "额外最大生命数",
+      "name_es": "Vida máx. adicional",
+      "description_template_ru": "+{s:instance_amount} к максимуму жизней и +{s:instance_amount} {instance_amount_count, plural, one{жизнь} few {жизни} other{жизней}} в начале каждой игры.",
+      "description_template_en": "+{s:instance_amount} max {instance_amount_count, plural, one{life} other{lives}}, and start each run with {s:instance_amount} additional {instance_amount_count, plural, one{life} other{lives}}.",
+      "description_template_zh": "+{s:instance_amount} {instance_amount_count, plural, one{生命} other{生命}}数量，每次挑战开始时拥有{s:instance_amount}条额外{instance_amount_count, plural, one{生命} other{生命}}。",
+      "description_template_es": "+{s:instance_amount} de vida {instance_amount_count, plural, one{máxima} other{máxima}}, e iniciar cada ronda con {s:instance_amount} de vida {instance_amount_count, plural, one{adicional} other{adicionales}}.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/extra_max_life.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_MaxLife": 1.0,
+          "EDarkCarnivalGameModeAttribute_StartingLife": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "❤ Máximo Adicional",
+      "name_th": "ชีวิตสูงสุดเพิ่มเติม",
+      "name_de": "Zusätzliche max. Leben",
+      "description_template_de": "+{s:instance_amount} max. {instance_amount_count, plural, one{Leben} other{Leben}}, und beginne jeden Durchlauf mit {s:instance_amount} {instance_amount_count, plural, one{zusätzlichen Leben} other{zusätzlichen Leben}}.",
+      "description_template_pt": "+{s:instance_amount} de {instance_amount_count, plural, one{vida máxima} other{vidas máximas}} e comece cada partida com {s:instance_amount} {instance_amount_count, plural, one{vida adicional} other{vidas adicionais}}.",
+      "description_template_th": "+{s:instance_amount} {instance_amount_count, plural, one{ชีวิตสูงสุด} other{ชีวิตสูงสุด}} และเริ่มแต่ละรอบด้วย{instance_amount_count, plural, one{ชีวิต} other{ชีวิต}}เพิ่มเติม {s:instance_amount} ชีวิต"
+    },
+    "bonus_all_stat": {
+      "id": 51,
+      "name_ru": "Все атрибуты",
+      "name_en": "All Attributes",
+      "name_zh": "全属性",
+      "name_es": "Todos los atributos",
+      "description_template_ru": "+{s:instance_amount} ко всем атрибутам.",
+      "description_template_en": "+{s:instance_amount} to all attributes.",
+      "description_template_zh": "+{s:instance_amount} 全属性。",
+      "description_template_es": "+{s:instance_amount} de todos los atributos.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/all_attributes.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {
+          "EDarkCarnivalGameModeAttribute_BonusAllStats": 1.0
+        },
+        "modifier_functions": {}
+      },
+      "name_pt": "Todos os Atributos",
+      "name_th": "ค่าสถานะทั้งหมด",
+      "name_de": "Bonus auf alle Attribute",
+      "description_template_de": "+{s:instance_amount} auf alle Attribute.",
+      "description_template_pt": "+{s:instance_amount} em todos os atributos.",
+      "description_template_th": "+{s:instance_amount} ค่าสถานะทั้งหมด"
+    },
+    "augment_affinity": {
+      "id": 52,
+      "name_ru": null,
+      "name_en": null,
+      "name_zh": null,
+      "name_es": null,
+      "description_template_ru": null,
+      "description_template_en": null,
+      "description_template_zh": null,
+      "description_template_es": null,
+      "icon": "file://{images}/events/dark_carnival/icons/cog_rare.png",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {}
+      }
+    },
+    "bonus_armor_magic_resistance": {
+      "id": 53,
+      "name_ru": "Стойкость",
+      "name_en": "Fortitude",
+      "name_zh": "坚毅",
+      "name_es": "Fortaleza",
+      "description_template_ru": "+{s:instance_amount} к броне, а также +2% к сопротивлению магии за каждую единицу брони.",
+      "description_template_en": "+{s:instance_amount} armor, plus 2% magic resistance per point of armor.",
+      "description_template_zh": "+{s:instance_amount} 护甲，每点护甲额外提供2%魔法抗性。",
+      "description_template_es": "+{s:instance_amount} de armadura, y un 20 % de resistencia mágica por cada punto de armadura.",
+      "icon": "file://{images}/items/hood_of_defiance.png",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS": 1.0,
+          "MODIFIER_PROPERTY_MAGICAL_RESISTANCE_DIRECT_MODIFICATION": 2.0
+        }
+      },
+      "name_pt": "Fortitude",
+      "name_th": "ความทรหด",
+      "name_de": "Standhaftigkeit",
+      "description_template_de": "+{s:instance_amount} Rüstung sowie 2% Magieresistenz pro Punkt Rüstung.",
+      "description_template_pt": "+{s:instance_amount} de armadura, mais 2% de resistência mágica por ponto de armadura.",
+      "description_template_th": "+{s:instance_amount} เกราะป้องกัน พร้อมความต้านทานเวทมนตร์ 2% ต่อเกราะป้องกันทุก 1 หน่วย"
+    },
+    "bonus_attack_damage": {
+      "id": 54,
+      "name_ru": "Урон от атак",
+      "name_en": "Attack Damage",
+      "name_zh": "攻击伤害",
+      "name_es": "Daño de ataque",
+      "description_template_ru": "+{s:instance_amount} к урону от атак.",
+      "description_template_en": "+{s:instance_amount} attack damage.",
+      "description_template_zh": "+{s:instance_amount} 攻击力。",
+      "description_template_es": "+{s:instance_amount} de daño de ataque.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/attack_damage.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE": 1.0
+        }
+      },
+      "name_pt": "Dano de Ataque",
+      "name_th": "พลังโจมตี",
+      "name_de": "Angriffsschaden",
+      "description_template_de": "+{s:instance_amount} Angriffsschaden.",
+      "description_template_pt": "+{s:instance_amount} de dano de ataque.",
+      "description_template_th": "+{s:instance_amount} พลังโจมตี"
+    },
+    "bonus_evasion": {
+      "id": 55,
+      "name_ru": "Уклонение",
+      "name_en": "Evasion",
+      "name_zh": "闪避",
+      "name_es": "Evasión",
+      "description_template_ru": "+{s:instance_amount}% к уклонению.",
+      "description_template_en": "+{s:instance_amount}% evasion.",
+      "description_template_zh": "+{s:instance_amount}% 闪避。",
+      "description_template_es": "+{s:instance_amount} % de evasión.",
+      "icon": "file://{images}/events/dark_carnival/pve/icons/upgrade_icons/evasion.svg",
+      "modifier_effects": {
+        "game_mode_attributes": {},
+        "modifier_functions": {
+          "MODIFIER_PROPERTY_EVASION_CONSTANT": 1.0
+        }
+      },
+      "name_pt": "Esquiva",
+      "name_th": "อัตราหลบหลีก",
+      "name_de": "Ausweichchance",
+      "description_template_de": "+{s:instance_amount}% Ausweichen.",
+      "description_template_pt": "+{s:instance_amount}% de esquiva.",
+      "description_template_th": "+{s:instance_amount}% การหลบหลีก"
+    }
+  },
+  "nodes": [
+    {
+      "key": "starting_gold_1",
+      "node_id": 7,
+      "blessing_type": "bonus_starting_gold",
+      "name_ru": "Стартовое золото",
+      "name_en": "Starting Gold",
+      "name_zh": "初始金钱",
+      "name_es": "Oro inicial",
+      "description_ru": "+25 к золоту в начале каждой игры.",
+      "description_en": "Start each run with 25 additional gold.",
+      "description_zh": "每局开始时拥有25额外金钱。",
+      "description_es": "Empieza cada partida con 25 de oro adicional.",
+      "cost": 1,
+      "value": 25.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 4.0,
+      "category_ru": "Лавка",
+      "category_en": "Shop",
+      "category_zh": "商店",
+      "category_es": "Tienda",
+      "name_pt": "Ouro inicial",
+      "name_th": "โกลด์เริ่มต้น",
+      "name_de": "Anfängliches Gold",
+      "category_de": "Laden",
+      "description_de": "Beginne jeden Durchlauf mit 25 zusätzlichem Gold.",
+      "description_pt": "Comece cada partida com 25 de ouro adicional.",
+      "description_th": "เริ่มแต่ละรอบด้วยโกลด์เพิ่มเติม 25",
+      "category_pt": "Loja",
+      "category_th": "ร้านค้า"
+    },
+    {
+      "key": "shop_reroll_cost_1",
+      "node_id": 11,
+      "blessing_type": "shop_reroll_cost",
+      "name_ru": "Замены дешевле",
+      "name_en": "Cheaper Rerolls",
+      "name_zh": "刷新降价",
+      "name_es": "Renovaciones más baratas",
+      "description_ru": "Замены товаров в лавке стоят на 5% дешевле.",
+      "description_en": "Shop rerolls cost 5% less.",
+      "description_zh": "刷新商店的花费减少5%。",
+      "description_es": "Las renovaciones de tienda cuestan un 5 % menos.",
+      "cost": 1,
+      "value": 5.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Renovações Acessíveis",
+      "name_th": "สุ่มใหม่ราคาถูกลง",
+      "name_de": "Günstigere Neuwürfe",
+      "description_de": "Neuwürfe im Laden kosten 5% weniger.",
+      "description_pt": "Renovações da loja custam 5% menos.",
+      "description_th": "การสุ่มร้านค้าใหม่มีราคาถูกลง 5%"
+    },
+    {
+      "key": "starting_gold_2",
+      "node_id": 8,
+      "blessing_type": "bonus_starting_gold",
+      "name_ru": "Стартовое золото",
+      "name_en": "Starting Gold",
+      "name_zh": "初始金钱",
+      "name_es": "Oro inicial",
+      "description_ru": "+25 к золоту в начале каждой игры.",
+      "description_en": "Start each run with 25 additional gold.",
+      "description_zh": "每局开始时拥有25额外金钱。",
+      "description_es": "Empieza cada partida con 25 de oro adicional.",
+      "cost": 1,
+      "value": 25.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Ouro inicial",
+      "name_th": "โกลด์เริ่มต้น",
+      "name_de": "Anfängliches Gold",
+      "description_de": "Beginne jeden Durchlauf mit 25 zusätzlichem Gold.",
+      "description_pt": "Comece cada partida com 25 de ouro adicional.",
+      "description_th": "เริ่มแต่ละรอบด้วยโกลด์เพิ่มเติม 25"
+    },
+    {
+      "key": "lto_slot_1",
+      "node_id": 23,
+      "blessing_type": "limited_time_offer_slot",
+      "name_ru": "Ограниченное предложение",
+      "name_en": "Extra Limited Offer",
+      "name_zh": "额外限时优惠",
+      "name_es": "Oferta limitada adicional",
+      "description_ru": "В лавке появляется ещё одно ограниченное предложение.",
+      "description_en": "The shop offers one additional Limited Offer.",
+      "description_zh": "商店额外提供一个限时优惠。",
+      "description_es": "La tienda tiene una oferta limitada adicional.",
+      "cost": 3,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Nova Oferta Limitada",
+      "description_pt": "A loja oferece uma oferta limitada adicional.",
+      "name_th": "ข้อเสนอในระยะเวลาจำกัดเพิ่มเติม",
+      "description_th": "ร้านค้าจะมีข้อเสนอในระยะเวลาจำกัดเพิ่มอีก 1 รายการ",
+      "name_de": "Zusätzliches limitiertes Angebot",
+      "description_de": "Der Shop bietet ein zusätzliches, limitiertes Angebot an."
+    },
+    {
+      "key": "free_reroll_2",
+      "node_id": 12,
+      "blessing_type": "shop_free_reroll",
+      "name_ru": "Бесплатная замена",
+      "name_en": "Free Reroll",
+      "name_zh": "免费刷新",
+      "name_es": "Renovación gratis",
+      "description_ru": "1 бесплатная замена товаров в лавке на каждую игру.",
+      "description_en": "Gain 1 free shop reroll per run.",
+      "description_zh": "每局获得1次商店免费刷新。",
+      "description_es": "Obtén 1 renovación gratis de la tienda gratis por partida.",
+      "cost": 2,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Renovação Gratuita",
+      "name_th": "สุ่มใหม่ฟรี",
+      "name_de": "Kostenlose Neuwürfe",
+      "description_de": "Erhalte 1 kostenlosen Neuwurf im Laden pro Durchlauf.",
+      "description_pt": "Ganhe 1 renovação gratuita da loja por partida.",
+      "description_th": "รับสิทธิ์สุ่มร้านค้าใหม่ฟรี 1 ครั้งต่อรอบ"
+    },
+    {
+      "key": "starting_gold_3",
+      "node_id": 9,
+      "blessing_type": "bonus_starting_gold",
+      "name_ru": "Стартовое золото",
+      "name_en": "Starting Gold",
+      "name_zh": "初始金钱",
+      "name_es": "Oro inicial",
+      "description_ru": "+50 к золоту в начале каждой игры.",
+      "description_en": "Start each run with 50 additional gold.",
+      "description_zh": "每局开始时拥有50额外金钱。",
+      "description_es": "Empieza cada partida con 50 de oro adicional.",
+      "cost": 2,
+      "value": 50.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Ouro inicial",
+      "name_th": "โกลด์เริ่มต้น",
+      "name_de": "Anfängliches Gold",
+      "description_de": "Beginne jeden Durchlauf mit 50 zusätzlichem Gold.",
+      "description_pt": "Comece cada partida com 50 de ouro adicional.",
+      "description_th": "เริ่มแต่ละรอบด้วยโกลด์เพิ่มเติม 50"
+    },
+    {
+      "key": "free_reroll_3",
+      "node_id": 111,
+      "blessing_type": "shop_free_reroll",
+      "name_ru": "Бесплатная замена",
+      "name_en": "Free Reroll",
+      "name_zh": "免费刷新",
+      "name_es": "Renovación gratis",
+      "description_ru": "1 бесплатная замена товаров в лавке на каждую игру.",
+      "description_en": "Gain 1 free shop reroll per run.",
+      "description_zh": "每局获得1次商店免费刷新。",
+      "description_es": "Obtén 1 renovación gratis de la tienda gratis por partida.",
+      "cost": 2,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Renovação Gratuita",
+      "name_th": "สุ่มใหม่ฟรี",
+      "name_de": "Kostenlose Neuwürfe",
+      "description_de": "Erhalte 1 kostenlosen Neuwurf im Laden pro Durchlauf.",
+      "description_pt": "Ganhe 1 renovação gratuita da loja por partida.",
+      "description_th": "รับสิทธิ์สุ่มร้านค้าใหม่ฟรี 1 ครั้งต่อรอบ"
+    },
+    {
+      "key": "shop_slot_1",
+      "node_id": 22,
+      "blessing_type": "shop_item_slot",
+      "name_ru": "Ячейка в лавке",
+      "name_en": "Extra Shop Slot",
+      "name_zh": "额外商店栏位",
+      "name_es": "Espacio de la tienda adicional",
+      "description_ru": "В лавке появляется ещё один предмет.",
+      "description_en": "The shop offers one additional item.",
+      "description_zh": "商店额外提供一件物品。",
+      "description_es": "La tienda ofrece un objeto adicional.",
+      "cost": 6,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        15.0
+      ],
+      "color_rgb": [
+        218,
+        165,
+        32
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Espaço Adicional na Loja",
+      "description_pt": "A loja oferece um item adicional.",
+      "name_th": "ช่องร้านค้าเพิ่มเติม",
+      "description_th": "ร้านค้าจะมีไอเท็มเพิ่มอีก 1 ชิ้น",
+      "name_de": "Zusätzlicher Platz im Shop",
+      "description_de": "Der Shop bietet einen zusätzlichen Gegenstand an."
+    },
+    {
+      "key": "health_per_level_1",
+      "node_id": 29,
+      "blessing_type": "max_health_per_level",
+      "name_ru": "Жизненная сила",
+      "name_en": "Vitality",
+      "name_zh": "活力",
+      "name_es": "Vitalidad",
+      "description_ru": "+3 к максимальному здоровью за уровень.",
+      "description_en": "+3 max health per level.",
+      "description_zh": "+3 每级最大生命值。",
+      "description_es": "+3 de salud máx. por nivel.",
+      "cost": 1,
+      "value": 3.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 4.0,
+      "category_ru": "Ресурсы",
+      "category_en": "Resources",
+      "category_zh": "相关资源",
+      "category_es": "Recursos",
+      "name_pt": "Vitalidade",
+      "name_th": "พลังชีวิต",
+      "name_de": "Vitalität",
+      "category_de": "Ressourcen",
+      "description_de": "+3 max. Leben pro Stufe.",
+      "description_pt": "+3 de vida máxima por nível.",
+      "description_th": "+3 พลังชีวิตสูงสุดต่อเลเวล",
+      "category_pt": "Recursos",
+      "category_th": "ทรัพยากร"
+    },
+    {
+      "key": "mana_per_level_1",
+      "node_id": 32,
+      "blessing_type": "max_mana_per_level",
+      "name_ru": "Энергия",
+      "name_en": "Energy",
+      "name_zh": "能量",
+      "name_es": "Energía",
+      "description_ru": "+3 к максимальной мане за уровень.",
+      "description_en": "+3 max mana per level.",
+      "description_zh": "+3 每级最大魔法值。",
+      "description_es": "+3 de maná máx. por nivel.",
+      "cost": 1,
+      "value": 3.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Energia",
+      "name_th": "พลังงาน",
+      "name_de": "Energie",
+      "description_de": "+3 max. Mana pro Stufe.",
+      "description_pt": "+3 de mana máxima por nível.",
+      "description_th": "+3 มานาสูงสุดต่อเลเวล"
+    },
+    {
+      "key": "potion_recovery_1",
+      "node_id": 34,
+      "blessing_type": "potion_effectiveness",
+      "name_ru": "Заряженные зелья",
+      "name_en": "Potent Potions",
+      "name_zh": "强效药剂",
+      "name_es": "Pociones potentes",
+      "description_ru": "Зелья на 5% эффективнее.",
+      "description_en": "Potions are 5% more effective.",
+      "description_zh": "药水效果提升5%。",
+      "description_es": "Las pociones son un 5 % más eficaces.",
+      "cost": 1,
+      "value": 5.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Poções Potentes",
+      "name_th": "ยาฤทธิ์แรง",
+      "name_de": "Mächtige Tränke",
+      "description_de": "Tränke sind 5% effektiver.",
+      "description_pt": "Poções são 5% mais eficazes.",
+      "description_th": "ยามีประสิทธิภาพเพิ่มขึ้น 5%"
+    },
+    {
+      "key": "starting_life_1",
+      "node_id": 41,
+      "blessing_type": "starting_life",
+      "name_ru": "Дополнительная жизнь",
+      "name_en": "Extra Life",
+      "name_zh": "额外生命",
+      "name_es": "Vida extra",
+      "description_ru": "+1 жизнь в начале каждой игры.",
+      "description_en": "Start each run with 1 additional life.",
+      "description_zh": "每次挑战开始时拥有1条额外生命。",
+      "description_es": "Empieza cada partida con 1 vida adicional.",
+      "cost": 3,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "❤ Adicional",
+      "name_th": "ชีวิตเพิ่มเติม",
+      "name_de": "Zusätzliche Leben",
+      "description_de": "Beginne jeden Durchlauf mit 1 zusätzlichen Leben.",
+      "description_pt": "Comece cada partida com 1 vida adicional.",
+      "description_th": "เริ่มแต่ละรอบด้วยชีวิตเพิ่มเติม 1 ชีวิต"
+    },
+    {
+      "key": "potion_recovery_2",
+      "node_id": 35,
+      "blessing_type": "potion_effectiveness",
+      "name_ru": "Заряженные зелья",
+      "name_en": "Potent Potions",
+      "name_zh": "强效药剂",
+      "name_es": "Pociones potentes",
+      "description_ru": "Зелья на 10% эффективнее.",
+      "description_en": "Potions are 10% more effective.",
+      "description_zh": "药水效果提升10%。",
+      "description_es": "Las pociones son un 10 % más eficaces.",
+      "cost": 2,
+      "value": 10.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Poções Potentes",
+      "name_th": "ยาฤทธิ์แรง",
+      "name_de": "Mächtige Tränke",
+      "description_de": "Tränke sind 10% effektiver.",
+      "description_pt": "Poções são 10% mais eficazes.",
+      "description_th": "ยามีประสิทธิภาพเพิ่มขึ้น 10%"
+    },
+    {
+      "key": "mana_per_level_2",
+      "node_id": 33,
+      "blessing_type": "max_mana_per_level",
+      "name_ru": "Энергия",
+      "name_en": "Energy",
+      "name_zh": "能量",
+      "name_es": "Energía",
+      "description_ru": "+6 к максимальной мане за уровень.",
+      "description_en": "+6 max mana per level.",
+      "description_zh": "+6 每级最大魔法值。",
+      "description_es": "+6 de maná máx. por nivel.",
+      "cost": 2,
+      "value": 6.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Energia",
+      "name_th": "พลังงาน",
+      "name_de": "Energie",
+      "description_de": "+6 max. Mana pro Stufe.",
+      "description_pt": "+6 de mana máxima por nível.",
+      "description_th": "+6 มานาสูงสุดต่อเลเวล"
+    },
+    {
+      "key": "health_per_level_2",
+      "node_id": 30,
+      "blessing_type": "max_health_per_level",
+      "name_ru": "Жизненная сила",
+      "name_en": "Vitality",
+      "name_zh": "活力",
+      "name_es": "Vitalidad",
+      "description_ru": "+6 к максимальному здоровью за уровень.",
+      "description_en": "+6 max health per level.",
+      "description_zh": "+6 每级最大生命值。",
+      "description_es": "+6 de salud máx. por nivel.",
+      "cost": 2,
+      "value": 6.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Vitalidade",
+      "name_th": "พลังชีวิต",
+      "name_de": "Vitalität",
+      "description_de": "+6 max. Leben pro Stufe.",
+      "description_pt": "+6 de vida máxima por nível.",
+      "description_th": "+6 พลังชีวิตสูงสุดต่อเลเวล"
+    },
+    {
+      "key": "max_life_1",
+      "node_id": 46,
+      "blessing_type": "max_life_starting_life",
+      "name_ru": "Повышенный запас жизней",
+      "name_en": "Extra Max Life",
+      "name_zh": "额外最大生命数",
+      "name_es": "Vida máx. adicional",
+      "description_ru": "+1 к максимуму жизней и +1 жизнь в начале каждой игры.",
+      "description_en": "+1 max life, and start each run with 1 additional life.",
+      "description_zh": "+1 生命数量，每次挑战开始时拥有1条额外生命。",
+      "description_es": "+1 de vida máxima, e iniciar cada ronda con 1 de vida adicional.",
+      "cost": 6,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        -25.0
+      ],
+      "color_rgb": [
+        50,
+        205,
+        50
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "❤ Máximo Adicional",
+      "name_th": "ชีวิตสูงสุดเพิ่มเติม",
+      "name_de": "Zusätzliche max. Leben",
+      "description_de": "+1 max. Leben, und beginne jeden Durchlauf mit 1 zusätzlichen Leben.",
+      "description_pt": "+1 de vida máxima e comece cada partida com 1 vida adicional.",
+      "description_th": "+1 ชีวิตสูงสุด และเริ่มแต่ละรอบด้วยชีวิตเพิ่มเติม 1 ชีวิต"
+    },
+    {
+      "key": "primary_stat_1",
+      "node_id": 48,
+      "blessing_type": "bonus_primary_stat",
+      "name_ru": "Атрибуты",
+      "name_en": "Attributes",
+      "name_zh": "属性",
+      "name_es": "Atributos",
+      "description_ru": "+3 к основному атрибуту, или втрое меньше к каждому атрибуту для универсальных героев.",
+      "description_en": "+3 to your primary attribute, or a third as much to all attributes for Universal heroes.",
+      "description_zh": "+3 主属性，全才英雄则是所有属性各获得其三分之一。",
+      "description_es": "+3 de tu atributo principal o un tercio de esa cantidad de todos los atributos para los héroes universales.",
+      "cost": 1,
+      "value": 3.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 4.0,
+      "category_ru": "Мощь",
+      "category_en": "Power",
+      "category_zh": "强化",
+      "category_es": "Poder",
+      "name_pt": "Atributos",
+      "name_th": "ค่าสถานะ",
+      "name_de": "Attribute",
+      "category_de": "Macht",
+      "description_de": "+3 auf dein Primärattribut oder ein Drittel davon auf alle Attribute für Universal-Helden.",
+      "description_pt": "+3 no seu atributo primário, ou um terço disso em todos os atributos para heróis Universais.",
+      "description_th": "+3 ค่าสถานะหลัก หรือหนึ่งในสามของค่าดังกล่าวให้กับค่าสถานะทั้งหมดสำหรับฮีโร่สาย Universal",
+      "category_pt": "Poder",
+      "category_th": "พลัง"
+    },
+    {
+      "key": "primary_stat_2",
+      "node_id": 49,
+      "blessing_type": "bonus_primary_stat",
+      "name_ru": "Атрибуты",
+      "name_en": "Attributes",
+      "name_zh": "属性",
+      "name_es": "Atributos",
+      "description_ru": "+3 к основному атрибуту, или втрое меньше к каждому атрибуту для универсальных героев.",
+      "description_en": "+3 to your primary attribute, or a third as much to all attributes for Universal heroes.",
+      "description_zh": "+3 主属性，全才英雄则是所有属性各获得其三分之一。",
+      "description_es": "+3 de tu atributo principal o un tercio de esa cantidad de todos los atributos para los héroes universales.",
+      "cost": 1,
+      "value": 3.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Atributos",
+      "name_th": "ค่าสถานะ",
+      "name_de": "Attribute",
+      "description_de": "+3 auf dein Primärattribut oder ein Drittel davon auf alle Attribute für Universal-Helden.",
+      "description_pt": "+3 no seu atributo primário, ou um terço disso em todos os atributos para heróis Universais.",
+      "description_th": "+3 ค่าสถานะหลัก หรือหนึ่งในสามของค่าดังกล่าวให้กับค่าสถานะทั้งหมดสำหรับฮีโร่สาย Universal"
+    },
+    {
+      "key": "all_stat_1",
+      "node_id": 112,
+      "blessing_type": "bonus_all_stat",
+      "name_ru": "Все атрибуты",
+      "name_en": "All Attributes",
+      "name_zh": "全属性",
+      "name_es": "Todos los atributos",
+      "description_ru": "+2 ко всем атрибутам.",
+      "description_en": "+2 to all attributes.",
+      "description_zh": "+2 全属性。",
+      "description_es": "+2 de todos los atributos.",
+      "cost": 1,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Todos os Atributos",
+      "name_th": "ค่าสถานะทั้งหมด",
+      "name_de": "Bonus auf alle Attribute",
+      "description_de": "+2 auf alle Attribute.",
+      "description_pt": "+2 em todos os atributos.",
+      "description_th": "+2 ค่าสถานะทั้งหมด"
+    },
+    {
+      "key": "starting_augment_1",
+      "node_id": 19,
+      "blessing_type": "starting_enchantment_scroll",
+      "name_ru": "Стартовая примочка",
+      "name_en": "Starting Augment",
+      "name_zh": "初始强化",
+      "name_es": "Aumento inicial",
+      "description_ru": "Ваш герой начинает каждую игру со случайной обычной примочкой.",
+      "description_en": "Start each run with a random common Augment for your hero.",
+      "description_zh": "每次开局时，你的英雄随机获得一个普通强化。",
+      "description_es": "Empieza cada partida con un aumento común aleatorio para tu héroe.",
+      "cost": 3,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Aprimoramento Inicial",
+      "description_pt": "Começa cada partida com um aprimoramento comum aleatório para o seu herói.",
+      "name_th": "ส่วนเสริมเริ่มต้น",
+      "description_th": "เริ่ม​การ​เล่น​แต่ละ​รอบ​ด้วย​ส่วนเสริม​ระดับ​ธรรมดา​แบบ​สุ่ม​สำหรับ​ฮีโร่​ของ​คุณ",
+      "name_de": "Anfängliche Verbesserung",
+      "description_de": "Gewährt anfänglich bei jedem Durchgang eine zufällig ausgewählte, gewöhnliche Verbesserung für den eigenen Helden."
+    },
+    {
+      "key": "primary_stat_3",
+      "node_id": 93,
+      "blessing_type": "bonus_primary_stat",
+      "name_ru": "Атрибуты",
+      "name_en": "Attributes",
+      "name_zh": "属性",
+      "name_es": "Atributos",
+      "description_ru": "+3 к основному атрибуту, или втрое меньше к каждому атрибуту для универсальных героев.",
+      "description_en": "+3 to your primary attribute, or a third as much to all attributes for Universal heroes.",
+      "description_zh": "+3 主属性，全才英雄则是所有属性各获得其三分之一。",
+      "description_es": "+3 de tu atributo principal o un tercio de esa cantidad de todos los atributos para los héroes universales.",
+      "cost": 2,
+      "value": 3.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Atributos",
+      "name_th": "ค่าสถานะ",
+      "name_de": "Attribute",
+      "description_de": "+3 auf dein Primärattribut oder ein Drittel davon auf alle Attribute für Universal-Helden.",
+      "description_pt": "+3 no seu atributo primário, ou um terço disso em todos os atributos para heróis Universais.",
+      "description_th": "+3 ค่าสถานะหลัก หรือหนึ่งในสามของค่าดังกล่าวให้กับค่าสถานะทั้งหมดสำหรับฮีโร่สาย Universal"
+    },
+    {
+      "key": "starting_augment_2",
+      "node_id": 20,
+      "blessing_type": "starting_enchantment_scroll_upgrade",
+      "name_ru": "Улучшение стартовой примочки",
+      "name_en": "Starting Augment Upgrade",
+      "name_zh": "初始强化升级",
+      "name_es": "Mejora del aumento inicial",
+      "description_ru": "Ваша случайная стартовая примочка имеет следующий уровень редкости.",
+      "description_en": "Your random starting Augment is upgraded one rarity.",
+      "description_zh": "你的随机初始强化的稀有度提升一级。",
+      "description_es": "Tu aumento inicial aleatorio fue mejorado un nivel de rareza.",
+      "cost": 2,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Melhoria do Aprimoramento Inicial",
+      "description_pt": "O seu aprimoramento inicial aleatório vai uma raridade para cima.",
+      "name_th": "อัปเกรดส่วนเสริมเริ่มต้น",
+      "description_th": "ส่วนเสริม​เริ่มต้นแบบสุ่ม​ของ​คุณ​จะ​ได้รับ​การ​อัปเกรด​ความหา​ยาก 1 ระดับ",
+      "name_de": "Anfängliches Verbesserungs-Upgrade",
+      "description_de": "Die anfängliche zufällige Verbesserung wird um eine Seltenheitsstufe aufgewertet."
+    },
+    {
+      "key": "all_stat_2",
+      "node_id": 129,
+      "blessing_type": "bonus_all_stat",
+      "name_ru": "Все атрибуты",
+      "name_en": "All Attributes",
+      "name_zh": "全属性",
+      "name_es": "Todos los atributos",
+      "description_ru": "+3 ко всем атрибутам.",
+      "description_en": "+3 to all attributes.",
+      "description_zh": "+3 全属性。",
+      "description_es": "+3 de todos los atributos.",
+      "cost": 2,
+      "value": 3.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Todos os Atributos",
+      "name_th": "ค่าสถานะทั้งหมด",
+      "name_de": "Bonus auf alle Attribute",
+      "description_de": "+3 auf alle Attribute.",
+      "description_pt": "+3 em todos os atributos.",
+      "description_th": "+3 ค่าสถานะทั้งหมด"
+    },
+    {
+      "key": "starting_augment_3",
+      "node_id": 21,
+      "blessing_type": "starting_enchantment_scroll_upgrade",
+      "name_ru": "Улучшение стартовой примочки",
+      "name_en": "Starting Augment Upgrade",
+      "name_zh": "初始强化升级",
+      "name_es": "Mejora del aumento inicial",
+      "description_ru": "Ваша случайная стартовая примочка имеет следующий уровень редкости.",
+      "description_en": "Your random starting Augment is upgraded one rarity.",
+      "description_zh": "你的随机初始强化的稀有度提升一级。",
+      "description_es": "Tu aumento inicial aleatorio fue mejorado un nivel de rareza.",
+      "cost": 6,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        -35.0
+      ],
+      "color_rgb": [
+        255,
+        140,
+        0
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Melhoria do Aprimoramento Inicial",
+      "description_pt": "O seu aprimoramento inicial aleatório vai uma raridade para cima.",
+      "name_th": "อัปเกรดส่วนเสริมเริ่มต้น",
+      "description_th": "ส่วนเสริม​เริ่มต้นแบบสุ่ม​ของ​คุณ​จะ​ได้รับ​การ​อัปเกรด​ความหา​ยาก 1 ระดับ",
+      "name_de": "Anfängliches Verbesserungs-Upgrade",
+      "description_de": "Die anfängliche zufällige Verbesserung wird um eine Seltenheitsstufe aufgewertet."
+    },
+    {
+      "key": "discount_amount_1",
+      "node_id": 13,
+      "blessing_type": "shop_discount_amount",
+      "name_ru": "Скидки крупнее",
+      "name_en": "Bigger Discounts",
+      "name_zh": "更大折扣",
+      "name_es": "Mayores descuentos",
+      "description_ru": "Увеличивает скидки в лавке ещё на 1%.",
+      "description_en": "Discounted shop items are an additional 1% off.",
+      "description_zh": "商店中的折扣物品额外享受1%的折扣。",
+      "description_es": "Los objetos con descuento de la tienda tienen una rebaja adicional del 1 %.",
+      "cost": 1,
+      "value": 1.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 4.0,
+      "category_ru": "Скидки",
+      "category_en": "Discounts",
+      "category_zh": "折扣",
+      "category_es": "Descuentos",
+      "name_pt": "Descontos Maiores",
+      "name_th": "ส่วนลดที่มากขึ้น",
+      "name_de": "Größere Rabatte",
+      "category_de": "Rabatte",
+      "description_de": "Reduzierte Gegenstände im Laden sind zusätzlich 1% günstiger.",
+      "description_pt": "Itens com desconto na loja têm mais 1% de desconto.",
+      "description_th": "ไอเท็มลดราคาในร้านค้าลดราคาเพิ่มอีก 1%",
+      "category_pt": "Descontos",
+      "category_th": "ส่วนลด"
+    },
+    {
+      "key": "augment_cost_1",
+      "node_id": 17,
+      "blessing_type": "augment_cost",
+      "name_ru": "Примочки дешевле",
+      "name_en": "Cheaper Augments",
+      "name_zh": "强化降价",
+      "name_es": "Aumentos más baratos",
+      "description_ru": "Примочки в лавке стоят на 1% дешевле.",
+      "description_en": "Augments in the shop cost 1% less gold.",
+      "description_zh": "商店中的强化的花费金钱减少1%。",
+      "description_es": "Los aumentos de la tienda cuestan un 1 % menos de oro.",
+      "cost": 1,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Aprimoramentos Acessíveis",
+      "name_th": "ส่วนเสริมราคาถูกลง",
+      "name_de": "Günstigere Verbesserungen",
+      "description_de": "Erweiterungen im Laden kosten 1% weniger Gold.",
+      "description_pt": "Aprimoramentos na loja custam 1% menos ouro.",
+      "description_th": "ส่วนเสริมในร้านค้าใช้โกลด์น้อยลง 1%"
+    },
+    {
+      "key": "discount_amount_2",
+      "node_id": 14,
+      "blessing_type": "shop_discount_amount",
+      "name_ru": "Скидки крупнее",
+      "name_en": "Bigger Discounts",
+      "name_zh": "更大折扣",
+      "name_es": "Mayores descuentos",
+      "description_ru": "Увеличивает скидки в лавке ещё на 1%.",
+      "description_en": "Discounted shop items are an additional 1% off.",
+      "description_zh": "商店中的折扣物品额外享受1%的折扣。",
+      "description_es": "Los objetos con descuento de la tienda tienen una rebaja adicional del 1 %.",
+      "cost": 1,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Descontos Maiores",
+      "name_th": "ส่วนลดที่มากขึ้น",
+      "name_de": "Größere Rabatte",
+      "description_de": "Reduzierte Gegenstände im Laden sind zusätzlich 1% günstiger.",
+      "description_pt": "Itens com desconto na loja têm mais 1% de desconto.",
+      "description_th": "ไอเท็มลดราคาในร้านค้าลดราคาเพิ่มอีก 1%"
+    },
+    {
+      "key": "life_cost_1",
+      "node_id": 24,
+      "blessing_type": "life_cost",
+      "name_ru": "Жизни дешевле",
+      "name_en": "Cheaper Lives",
+      "name_zh": "生命降价",
+      "name_es": "Vidas más baratas",
+      "description_ru": "Жизни в лавке стоят на 15% дешевле.",
+      "description_en": "Lives cost 15% less.",
+      "description_zh": "生命的花费减少15%。",
+      "description_es": "Las vidas cuestan un 15 % menos.",
+      "cost": 3,
+      "value": 15.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "❤ Acessível",
+      "name_th": "ชีวิตราคาถูกลง",
+      "name_de": "Günstigere Leben",
+      "description_de": "Leben kosten 15% weniger.",
+      "description_pt": "Vidas custam 15% menos.",
+      "description_th": "ชีวิตมีราคาถูกลง 15%"
+    },
+    {
+      "key": "augment_cost_2",
+      "node_id": 18,
+      "blessing_type": "augment_cost",
+      "name_ru": "Примочки дешевле",
+      "name_en": "Cheaper Augments",
+      "name_zh": "强化降价",
+      "name_es": "Aumentos más baratos",
+      "description_ru": "Примочки в лавке стоят на 2% дешевле.",
+      "description_en": "Augments in the shop cost 2% less gold.",
+      "description_zh": "商店中的强化的花费金钱减少2%。",
+      "description_es": "Los aumentos de la tienda cuestan un 2 % menos de oro.",
+      "cost": 2,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Aprimoramentos Acessíveis",
+      "name_th": "ส่วนเสริมราคาถูกลง",
+      "name_de": "Günstigere Verbesserungen",
+      "description_de": "Erweiterungen im Laden kosten 2% weniger Gold.",
+      "description_pt": "Aprimoramentos na loja custam 2% menos ouro.",
+      "description_th": "ส่วนเสริมในร้านค้าใช้โกลด์น้อยลง 2%"
+    },
+    {
+      "key": "discount_amount_3",
+      "node_id": 69,
+      "blessing_type": "shop_discount_amount",
+      "name_ru": "Скидки крупнее",
+      "name_en": "Bigger Discounts",
+      "name_zh": "更大折扣",
+      "name_es": "Mayores descuentos",
+      "description_ru": "Увеличивает скидки в лавке ещё на 3%.",
+      "description_en": "Discounted shop items are an additional 3% off.",
+      "description_zh": "商店中的折扣物品额外享受3%的折扣。",
+      "description_es": "Los objetos con descuento de la tienda tienen una rebaja adicional del 3 %.",
+      "cost": 2,
+      "value": 3.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Descontos Maiores",
+      "name_th": "ส่วนลดที่มากขึ้น",
+      "name_de": "Größere Rabatte",
+      "description_de": "Reduzierte Gegenstände im Laden sind zusätzlich 3% günstiger.",
+      "description_pt": "Itens com desconto na loja têm mais 3% de desconto.",
+      "description_th": "ไอเท็มลดราคาในร้านค้าลดราคาเพิ่มอีก 3%"
+    },
+    {
+      "key": "augment_cost_3",
+      "node_id": 73,
+      "blessing_type": "augment_cost",
+      "name_ru": "Примочки дешевле",
+      "name_en": "Cheaper Augments",
+      "name_zh": "强化降价",
+      "name_es": "Aumentos más baratos",
+      "description_ru": "Примочки в лавке стоят на 2% дешевле.",
+      "description_en": "Augments in the shop cost 2% less gold.",
+      "description_zh": "商店中的强化的花费金钱减少2%。",
+      "description_es": "Los aumentos de la tienda cuestan un 2 % menos de oro.",
+      "cost": 2,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Aprimoramentos Acessíveis",
+      "name_th": "ส่วนเสริมราคาถูกลง",
+      "name_de": "Günstigere Verbesserungen",
+      "description_de": "Erweiterungen im Laden kosten 2% weniger Gold.",
+      "description_pt": "Aprimoramentos na loja custam 2% menos ouro.",
+      "description_th": "ส่วนเสริมในร้านค้าใช้โกลด์น้อยลง 2%"
+    },
+    {
+      "key": "discount_item_1",
+      "node_id": 28,
+      "blessing_type": "shop_discount_item",
+      "name_ru": "Больше скидок",
+      "name_en": "More Discounts",
+      "name_zh": "更多折扣",
+      "name_es": "Más descuentos",
+      "description_ru": "Шанс в 50% получить на одну скидку больше при замене товаров в лавке.",
+      "description_en": "50% chance for each shop roll to discount an additional item.",
+      "description_zh": "每次商店刷新时，有50%的几率额外使一件物品打折。",
+      "description_es": "Cada renovación de la tienda tiene una probabilidad del 50 % de ofrecer un objeto adicional con descuento.",
+      "cost": 6,
+      "value": 50.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        25.0
+      ],
+      "color_rgb": [
+        100,
+        149,
+        237
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Mais Descontos",
+      "name_th": "ส่วนลดที่บ่อยขึ้น",
+      "name_de": "Mehr Rabatte",
+      "description_de": "50% Chance bei jedem Ladenangebot, einen zusätzlichen Gegenstand zu reduzieren.",
+      "description_pt": "50% de chance de cada renovação da loja dar desconto em um item adicional.",
+      "description_th": "มีโอกาส 50% ที่การสุ่มร้านค้าแต่ละครั้งจะลดราคาไอเท็มเพิ่มอีก 1 ชิ้น"
+    },
+    {
+      "key": "luck_1",
+      "node_id": 77,
+      "blessing_type": "luck_increase",
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_ru": "Больше удачи.",
+      "description_en": "More luck.",
+      "description_zh": "更多运气。",
+      "description_es": "Más suerte.",
+      "cost": 1,
+      "value": 4.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 4.0,
+      "category_ru": "Везение",
+      "category_en": "Fortune",
+      "category_zh": "运气",
+      "category_es": "Fortuna",
+      "name_pt": "Amuleto da Sorte",
+      "description_pt": "Mais sorte.",
+      "name_th": "เครื่องรางนำโชค",
+      "description_th": "โชคดียิ่งขึ้น",
+      "name_de": "Glücksbringer",
+      "description_de": "Mehr Glück.",
+      "category_de": "Glück",
+      "category_pt": "Fortuna",
+      "category_th": "โชคลาภ"
+    },
+    {
+      "key": "luck_2",
+      "node_id": 78,
+      "blessing_type": "luck_increase",
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_ru": "Больше удачи.",
+      "description_en": "More luck.",
+      "description_zh": "更多运气。",
+      "description_es": "Más suerte.",
+      "cost": 1,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amuleto da Sorte",
+      "description_pt": "Mais sorte.",
+      "name_th": "เครื่องรางนำโชค",
+      "description_th": "โชคดียิ่งขึ้น",
+      "name_de": "Glücksbringer",
+      "description_de": "Mehr Glück."
+    },
+    {
+      "key": "luck_3",
+      "node_id": 79,
+      "blessing_type": "luck_increase",
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_ru": "Больше удачи.",
+      "description_en": "More luck.",
+      "description_zh": "更多运气。",
+      "description_es": "Más suerte.",
+      "cost": 1,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amuleto da Sorte",
+      "description_pt": "Mais sorte.",
+      "name_th": "เครื่องรางนำโชค",
+      "description_th": "โชคดียิ่งขึ้น",
+      "name_de": "Glücksbringer",
+      "description_de": "Mehr Glück."
+    },
+    {
+      "key": "legendary_augment_chance_1",
+      "node_id": 128,
+      "blessing_type": "legendary_augment_chance",
+      "name_ru": "Легендарные примочки",
+      "name_en": "Legendary Augments",
+      "name_zh": "传奇强化",
+      "name_es": "Aumentos legendarios",
+      "description_ru": "Удваивает шанс найти примочку легендарной редкости.",
+      "description_en": "Doubles chance for Augments to be Legendary.",
+      "description_zh": "强化变为传奇的几率翻倍。",
+      "description_es": "Las probabilidades de que los aumentos sean legendarios se duplican.",
+      "cost": 3,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Aprimoramentos Lendários",
+      "description_pt": "Dobra a chance de obter aprimoramentos lendários.",
+      "name_th": "ส่วนเสริมระดับตำนาน",
+      "description_th": "เพิ่มโอกาสที่ส่วนเสริมจะเป็นระดับตำนานเป็น 2 เท่า",
+      "name_de": "Legendäre Verbesserungen",
+      "description_de": "Verdoppelt die Chance, dass Verbesserungen legendär sind."
+    },
+    {
+      "key": "luck_4",
+      "node_id": 114,
+      "blessing_type": "luck_increase",
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_ru": "Ещё больше удачи.",
+      "description_en": "Even more luck.",
+      "description_zh": "还要更多的运气。",
+      "description_es": "Aún más suerte.",
+      "cost": 2,
+      "value": 8.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amuleto da Sorte",
+      "description_pt": "Ainda mais sorte.",
+      "name_th": "เครื่องรางนำโชค",
+      "description_th": "โชคดียิ่งขึ้นกว่าเดิมอีก",
+      "name_de": "Glücksbringer",
+      "description_de": "Noch mehr Glück."
+    },
+    {
+      "key": "luck_5",
+      "node_id": 115,
+      "blessing_type": "luck_increase",
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_ru": "Ещё больше удачи.",
+      "description_en": "Even more luck.",
+      "description_zh": "还要更多的运气。",
+      "description_es": "Aún más suerte.",
+      "cost": 2,
+      "value": 8.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amuleto da Sorte",
+      "description_pt": "Ainda mais sorte.",
+      "name_th": "เครื่องรางนำโชค",
+      "description_th": "โชคดียิ่งขึ้นกว่าเดิมอีก",
+      "name_de": "Glücksbringer",
+      "description_de": "Noch mehr Glück."
+    },
+    {
+      "key": "luck_6",
+      "node_id": 116,
+      "blessing_type": "luck_increase",
+      "name_ru": "Талисман удачи",
+      "name_en": "Lucky Charm",
+      "name_zh": "护身符",
+      "name_es": "Amuleto de la Suerte",
+      "description_ru": "Ещё больше удачи.",
+      "description_en": "Even more luck.",
+      "description_zh": "还要更多的运气。",
+      "description_es": "Aún más suerte.",
+      "cost": 2,
+      "value": 8.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amuleto da Sorte",
+      "description_pt": "Ainda mais sorte.",
+      "name_th": "เครื่องรางนำโชค",
+      "description_th": "โชคดียิ่งขึ้นกว่าเดิมอีก",
+      "name_de": "Glücksbringer",
+      "description_de": "Noch mehr Glück."
+    },
+    {
+      "key": "augment_frequency_1",
+      "node_id": 75,
+      "blessing_type": "augment_frequency",
+      "name_ru": "Дополнительные примочки",
+      "name_en": "Extra Augments",
+      "name_zh": "额外强化",
+      "name_es": "Aumentos adicionales",
+      "description_ru": "При замене товаров в лавке появится ещё 1 базовый предмет с примочкой.",
+      "description_en": "Shop rolls 1 additional item component with an Augment.",
+      "description_zh": "商店额外刷新1个拥有强化的物品配件。",
+      "description_es": "Las renovaciones de la tienda ofrecen 1 componente de objetos adicionales con un aumento.",
+      "cost": 6,
+      "value": 1.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        35.0
+      ],
+      "color_rgb": [
+        0,
+        206,
+        209
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Aprimoramentos Adicionais",
+      "name_th": "ส่วนเสริมเพิ่มเติม",
+      "name_de": "Zusätzliche Verbesserungen",
+      "description_de": "Der Laden bietet 1 zusätzliche Gegenstandskomponente mit einer Erweiterung an.",
+      "description_pt": "A loja oferece 1 componente de item adicional com um Aprimoramento.",
+      "description_th": "ร้านค้าจะสุ่มชิ้นส่วนไอเท็มที่มีส่วนเสริมเพิ่มอีก 1 ชิ้น"
+    },
+    {
+      "key": "magic_resistance_1",
+      "node_id": 125,
+      "blessing_type": "bonus_magic_resistance",
+      "name_ru": "Сопротивление магии",
+      "name_en": "Magic Resistance",
+      "name_zh": "魔法抗性",
+      "name_es": "Resistencia a la magia",
+      "description_ru": "+2% к сопротивлению магии.",
+      "description_en": "+2% magic resistance.",
+      "description_zh": "+2% 魔法抗性。",
+      "description_es": "+2 % de resistencia mágica.",
+      "cost": 1,
+      "value": 2.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 4.0,
+      "category_ru": "Выживание",
+      "category_en": "Survival",
+      "category_zh": "生存",
+      "category_es": "Supervivencia",
+      "name_pt": "Resistência Mágica",
+      "name_th": "ความต้านทานเวทมนตร์",
+      "name_de": "Magieresistenz",
+      "category_de": "Überleben",
+      "description_de": "+2% Magieresistenz.",
+      "description_pt": "+2% de resistência mágica.",
+      "description_th": "+2% ความต้านทานเวทมนตร์",
+      "category_pt": "Sobrevivência",
+      "category_th": "เอาชีวิตรอด"
+    },
+    {
+      "key": "movement_speed_1",
+      "node_id": 42,
+      "blessing_type": "bonus_movement_speed",
+      "name_ru": "Проворство",
+      "name_en": "Swiftness",
+      "name_zh": "迅捷",
+      "name_es": "Rapidez",
+      "description_ru": "+4 к скорости передвижения.",
+      "description_en": "+4 movement speed.",
+      "description_zh": "+4 移动速度。",
+      "description_es": "+4 de velocidad de movimiento.",
+      "cost": 1,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Rapidez",
+      "name_th": "ความว่องไว",
+      "name_de": "Schnelligkeit",
+      "description_de": "+4 Bewegungstempo.",
+      "description_pt": "+4 de velocidade de movimento.",
+      "description_th": "+4 ความเร็วในการเคลื่อนที่"
+    },
+    {
+      "key": "armor_1",
+      "node_id": 124,
+      "blessing_type": "bonus_armor",
+      "name_ru": "Броня",
+      "name_en": "Armor",
+      "name_zh": "战甲",
+      "name_es": "Armadura",
+      "description_ru": "+2 к броне.",
+      "description_en": "+2 armor.",
+      "description_zh": "+2 护甲。",
+      "description_es": "+2 de armadura.",
+      "cost": 1,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Armadura",
+      "name_th": "เกราะป้องกัน",
+      "name_de": "Rüstung",
+      "description_de": "+2 Rüstung.",
+      "description_pt": "+2 de armadura.",
+      "description_th": "+2 เกราะป้องกัน"
+    },
+    {
+      "key": "evasion_1",
+      "node_id": 126,
+      "blessing_type": "bonus_evasion",
+      "name_ru": "Уклонение",
+      "name_en": "Evasion",
+      "name_zh": "闪避",
+      "name_es": "Evasión",
+      "description_ru": "+4% к уклонению.",
+      "description_en": "+4% evasion.",
+      "description_zh": "+4% 闪避。",
+      "description_es": "+4 % de evasión.",
+      "cost": 3,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Esquiva",
+      "name_th": "อัตราหลบหลีก",
+      "name_de": "Ausweichchance",
+      "description_de": "+4% Ausweichen.",
+      "description_pt": "+4% de esquiva.",
+      "description_th": "+4% การหลบหลีก"
+    },
+    {
+      "key": "movement_speed_2",
+      "node_id": 43,
+      "blessing_type": "bonus_movement_speed",
+      "name_ru": "Проворство",
+      "name_en": "Swiftness",
+      "name_zh": "迅捷",
+      "name_es": "Rapidez",
+      "description_ru": "+4 к скорости передвижения.",
+      "description_en": "+4 movement speed.",
+      "description_zh": "+4 移动速度。",
+      "description_es": "+4 de velocidad de movimiento.",
+      "cost": 2,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Rapidez",
+      "name_th": "ความว่องไว",
+      "name_de": "Schnelligkeit",
+      "description_de": "+4 Bewegungstempo.",
+      "description_pt": "+4 de velocidade de movimento.",
+      "description_th": "+4 ความเร็วในการเคลื่อนที่"
+    },
+    {
+      "key": "magic_resistance_2",
+      "node_id": 127,
+      "blessing_type": "bonus_magic_resistance",
+      "name_ru": "Сопротивление магии",
+      "name_en": "Magic Resistance",
+      "name_zh": "魔法抗性",
+      "name_es": "Resistencia a la magia",
+      "description_ru": "+4% к сопротивлению магии.",
+      "description_en": "+4% magic resistance.",
+      "description_zh": "+4% 魔法抗性。",
+      "description_es": "+4 % de resistencia mágica.",
+      "cost": 2,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Resistência Mágica",
+      "name_th": "ความต้านทานเวทมนตร์",
+      "name_de": "Magieresistenz",
+      "description_de": "+4% Magieresistenz.",
+      "description_pt": "+4% de resistência mágica.",
+      "description_th": "+4% ความต้านทานเวทมนตร์"
+    },
+    {
+      "key": "movement_speed_3",
+      "node_id": 92,
+      "blessing_type": "bonus_movement_speed",
+      "name_ru": "Проворство",
+      "name_en": "Swiftness",
+      "name_zh": "迅捷",
+      "name_es": "Rapidez",
+      "description_ru": "+4 к скорости передвижения.",
+      "description_en": "+4 movement speed.",
+      "description_zh": "+4 移动速度。",
+      "description_es": "+4 de velocidad de movimiento.",
+      "cost": 2,
+      "value": 4.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Rapidez",
+      "name_th": "ความว่องไว",
+      "name_de": "Schnelligkeit",
+      "description_de": "+4 Bewegungstempo.",
+      "description_pt": "+4 de velocidade de movimento.",
+      "description_th": "+4 ความเร็วในการเคลื่อนที่"
+    },
+    {
+      "key": "movement_speed_pct_1",
+      "node_id": 44,
+      "blessing_type": "bonus_movement_speed_pct",
+      "name_ru": "Больше проворства",
+      "name_en": "Greater Swiftness",
+      "name_zh": "强力迅捷",
+      "name_es": "Más rapidez",
+      "description_ru": "+5% к скорости передвижения.",
+      "description_en": "+5% movement speed.",
+      "description_zh": "+5% 移动速度。",
+      "description_es": "+5 % de velocidad de movimiento.",
+      "cost": 6,
+      "value": 5.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        5.0
+      ],
+      "color_rgb": [
+        192,
+        192,
+        192
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Grande Rapidez",
+      "name_th": "ความว่องไวขั้นสูง",
+      "name_de": "Größere Schnelligkeit",
+      "description_de": "+5% Bewegungstempo.",
+      "description_pt": "+5% de velocidade de movimento.",
+      "description_th": "+5% ความเร็วในการเคลื่อนที่"
+    },
+    {
+      "key": "attack_damage_1",
+      "node_id": 121,
+      "blessing_type": "bonus_attack_damage",
+      "name_ru": "Урон от атак",
+      "name_en": "Attack Damage",
+      "name_zh": "攻击伤害",
+      "name_es": "Daño de ataque",
+      "description_ru": "+4 к урону от атак.",
+      "description_en": "+4 attack damage.",
+      "description_zh": "+4 攻击力。",
+      "description_es": "+4 de daño de ataque.",
+      "cost": 1,
+      "value": 4.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 4.0,
+      "category_ru": "Атака",
+      "category_en": "Attack",
+      "category_zh": "进攻",
+      "category_es": "Ataque",
+      "name_pt": "Dano de Ataque",
+      "name_th": "พลังโจมตี",
+      "name_de": "Angriffsschaden",
+      "category_de": "Angriff",
+      "description_de": "+4 Angriffsschaden.",
+      "description_pt": "+4 de dano de ataque.",
+      "description_th": "+4 พลังโจมตี",
+      "category_pt": "Ataque",
+      "category_th": "โจมตี"
+    },
+    {
+      "key": "attack_speed_1",
+      "node_id": 51,
+      "blessing_type": "bonus_attack_speed",
+      "name_ru": "Скорость атаки",
+      "name_en": "Attack Speed",
+      "name_zh": "攻击速度",
+      "name_es": "Velocidad de ataque",
+      "description_ru": "+5 к скорости атаки.",
+      "description_en": "+5 attack speed.",
+      "description_zh": "+5 攻击速度。",
+      "description_es": "+5 de velocidad de ataque.",
+      "cost": 1,
+      "value": 5.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Velocidade de Ataque",
+      "name_th": "ความเร็วในการโจมตี",
+      "name_de": "Angriffstempo",
+      "description_de": "+5 Angriffstempo.",
+      "description_pt": "+5 de velocidade de ataque.",
+      "description_th": "+5 ความเร็วในการโจมตี"
+    },
+    {
+      "key": "attack_damage_2",
+      "node_id": 122,
+      "blessing_type": "bonus_attack_damage",
+      "name_ru": "Урон от атак",
+      "name_en": "Attack Damage",
+      "name_zh": "攻击伤害",
+      "name_es": "Daño de ataque",
+      "description_ru": "+3 к урону от атак.",
+      "description_en": "+3 attack damage.",
+      "description_zh": "+3 攻击力。",
+      "description_es": "+3 de daño de ataque.",
+      "cost": 1,
+      "value": 3.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Dano de Ataque",
+      "name_th": "พลังโจมตี",
+      "name_de": "Angriffsschaden",
+      "description_de": "+3 Angriffsschaden.",
+      "description_pt": "+3 de dano de ataque.",
+      "description_th": "+3 พลังโจมตี"
+    },
+    {
+      "key": "attack_range_1",
+      "node_id": 54,
+      "blessing_type": "bonus_attack_range",
+      "name_ru": "Дальность атаки",
+      "name_en": "Attack Range",
+      "name_zh": "攻击距离",
+      "name_es": "Alcance de ataque",
+      "description_ru": "+80 к дальности атаки. Герои ближнего боя получают половину.",
+      "description_en": "+80 attack range. Melee heroes gain half.",
+      "description_zh": "+80 攻击距离。近战英雄获得一半。",
+      "description_es": "+80 de alcance de lanzamiento. Héroes cuerpo a cuerpo obtienen la mitad.",
+      "cost": 3,
+      "value": 80.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Alcance de Ataque",
+      "name_th": "ระยะการโจมตี",
+      "name_de": "Angriffsreichweite",
+      "description_de": "+80 Angriffsreichweite. Nahkampfhelden erhalten die Hälfte.",
+      "description_pt": "+80 de alcance de ataque. Heróis corpo a corpo ganham metade.",
+      "description_th": "+80 ระยะโจมตี ฮีโร่โจมตีระยะใกล้ได้รับครึ่งหนึ่ง"
+    },
+    {
+      "key": "attack_speed_2",
+      "node_id": 52,
+      "blessing_type": "bonus_attack_speed",
+      "name_ru": "Скорость атаки",
+      "name_en": "Attack Speed",
+      "name_zh": "攻击速度",
+      "name_es": "Velocidad de ataque",
+      "description_ru": "+10 к скорости атаки.",
+      "description_en": "+10 attack speed.",
+      "description_zh": "+10 攻击速度。",
+      "description_es": "+10 de velocidad de ataque.",
+      "cost": 2,
+      "value": 10.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Velocidade de Ataque",
+      "name_th": "ความเร็วในการโจมตี",
+      "name_de": "Angriffstempo",
+      "description_de": "+10 Angriffstempo.",
+      "description_pt": "+10 de velocidade de ataque.",
+      "description_th": "+10 ความเร็วในการโจมตี"
+    },
+    {
+      "key": "attack_damage_3",
+      "node_id": 123,
+      "blessing_type": "bonus_attack_damage",
+      "name_ru": "Урон от атак",
+      "name_en": "Attack Damage",
+      "name_zh": "攻击伤害",
+      "name_es": "Daño de ataque",
+      "description_ru": "+8 к урону от атак.",
+      "description_en": "+8 attack damage.",
+      "description_zh": "+8 攻击力。",
+      "description_es": "+8 de daño de ataque.",
+      "cost": 2,
+      "value": 8.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Dano de Ataque",
+      "name_th": "พลังโจมตี",
+      "name_de": "Angriffsschaden",
+      "description_de": "+8 Angriffsschaden.",
+      "description_pt": "+8 de dano de ataque.",
+      "description_th": "+8 พลังโจมตี"
+    },
+    {
+      "key": "attack_speed_pct_1",
+      "node_id": 96,
+      "blessing_type": "bonus_attack_speed_pct",
+      "name_ru": "Больше скорости атаки",
+      "name_en": "Greater Attack Speed",
+      "name_zh": "强力攻击速度",
+      "name_es": "Más velocidad de ataque",
+      "description_ru": "+5% к скорости атаки.",
+      "description_en": "+5% attack speed.",
+      "description_zh": "+5% 攻击速度。",
+      "description_es": "+5 % de velocidad de ataque.",
+      "cost": 2,
+      "value": 5.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Grande Velocidade de Ataque",
+      "name_th": "ความเร็วในการโจมตีขั้นสูง",
+      "name_de": "Größeres Angriffstempo",
+      "description_de": "+5% Angriffstempo.",
+      "description_pt": "+5% de velocidade de ataque.",
+      "description_th": "+5% ความเร็วในการโจมตี"
+    },
+    {
+      "key": "lifesteal_1",
+      "node_id": 62,
+      "blessing_type": "bonus_lifesteal",
+      "name_ru": "Вампиризм",
+      "name_en": "Lifesteal",
+      "name_zh": "吸血",
+      "name_es": "Robo de vida",
+      "description_ru": "+8% к вампиризму.",
+      "description_en": "+8% lifesteal.",
+      "description_zh": "+8% 吸血。",
+      "description_es": "+8 % de robo de vida.",
+      "cost": 6,
+      "value": 8.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        -15.0
+      ],
+      "color_rgb": [
+        220,
+        20,
+        60
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Roubo de Vida",
+      "name_th": "ดูดพลังชีวิต",
+      "name_de": "Lebensraub",
+      "description_de": "+8% Lebensraub.",
+      "description_pt": "+8% de roubo de vida.",
+      "description_th": "+8% ดูดเลือด"
+    },
+    {
+      "key": "cast_range_1",
+      "node_id": 58,
+      "blessing_type": "bonus_cast_range",
+      "name_ru": "Дальность заклинаний",
+      "name_en": "Cast Range",
+      "name_zh": "施法距离",
+      "name_es": "Alcance de lanzamiento",
+      "description_ru": "+40 к дальности заклинаний.",
+      "description_en": "+40 cast range.",
+      "description_zh": "+40 施法距离。",
+      "description_es": "+40 de alcance de lanzamiento.",
+      "cost": 1,
+      "value": 40.0,
+      "is_start_node": true,
+      "pos": [
+        -42.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 4.0,
+      "category_ru": "Заклинания",
+      "category_en": "Spells",
+      "category_zh": "技能",
+      "category_es": "Hechizos",
+      "name_pt": "Alcance de Uso",
+      "name_th": "ระยะร่าย",
+      "name_de": "Zauberreichweite",
+      "category_de": "Zauber",
+      "description_de": "+40 Zauberreichweite.",
+      "description_pt": "+40 de alcance de uso.",
+      "description_th": "+40 ระยะร่าย",
+      "category_pt": "Magias",
+      "category_th": "เวทมนตร์"
+    },
+    {
+      "key": "spell_amp_1",
+      "node_id": 60,
+      "blessing_type": "bonus_spell_amp",
+      "name_ru": "Урон от заклинаний",
+      "name_en": "Spell Amplification",
+      "name_zh": "技能增强",
+      "name_es": "Otorga amplificaciones de hechizo.",
+      "description_ru": "+2% к урону от заклинаний.",
+      "description_en": "+2% spell amplification.",
+      "description_zh": "+2% 技能增强。",
+      "description_es": "+2 % de amplificación de hechizo.",
+      "cost": 1,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        -30.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amplificação Arcana",
+      "name_th": "เพิ่มความเสียหายสกิล",
+      "name_de": "Zauberverstärkung",
+      "description_de": "+2% Zauberverstärkung.",
+      "description_pt": "+2% de amplificação arcana.",
+      "description_th": "+2% เพิ่มความแรงเวทมนตร์"
+    },
+    {
+      "key": "cast_range_2",
+      "node_id": 59,
+      "blessing_type": "bonus_cast_range",
+      "name_ru": "Дальность заклинаний",
+      "name_en": "Cast Range",
+      "name_zh": "施法距离",
+      "name_es": "Alcance de lanzamiento",
+      "description_ru": "+40 к дальности заклинаний.",
+      "description_en": "+40 cast range.",
+      "description_zh": "+40 施法距离。",
+      "description_es": "+40 de alcance de lanzamiento.",
+      "cost": 1,
+      "value": 40.0,
+      "is_start_node": false,
+      "pos": [
+        -18.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Alcance de Uso",
+      "name_th": "ระยะร่าย",
+      "name_de": "Zauberreichweite",
+      "description_de": "+40 Zauberreichweite.",
+      "description_pt": "+40 de alcance de uso.",
+      "description_th": "+40 ระยะร่าย"
+    },
+    {
+      "key": "cooldown_1",
+      "node_id": 108,
+      "blessing_type": "cooldown_reduction",
+      "name_ru": "Уменьшение перезарядок",
+      "name_en": "Cooldown Reduction",
+      "name_zh": "冷却时间减少",
+      "name_es": "Reducción de tiempo de recarga",
+      "description_ru": "+5% к уменьшению перезарядок.",
+      "description_en": "+5% cooldown reduction.",
+      "description_zh": "+5% 冷却时间减少。",
+      "description_es": "+5 % de reducción de tiempo de recarga.",
+      "cost": 3,
+      "value": 5.0,
+      "is_start_node": false,
+      "pos": [
+        -6.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Redução de Intervalo Entre Usos",
+      "name_th": "ลดคูลดาวน์",
+      "name_de": "Abklingzeitreduzierung",
+      "description_de": "+5% Abklingzeitverringerung.",
+      "description_pt": "+5% de redução de intervalo entre usos.",
+      "description_th": "+5% ลดคูลดาวน์"
+    },
+    {
+      "key": "spell_amp_2",
+      "node_id": 61,
+      "blessing_type": "bonus_spell_amp",
+      "name_ru": "Урон от заклинаний",
+      "name_en": "Spell Amplification",
+      "name_zh": "技能增强",
+      "name_es": "Otorga amplificaciones de hechizo.",
+      "description_ru": "+2% к урону от заклинаний.",
+      "description_en": "+2% spell amplification.",
+      "description_zh": "+2% 技能增强。",
+      "description_es": "+2 % de amplificación de hechizo.",
+      "cost": 2,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        6.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amplificação Arcana",
+      "name_th": "เพิ่มความเสียหายสกิล",
+      "name_de": "Zauberverstärkung",
+      "description_de": "+2% Zauberverstärkung.",
+      "description_pt": "+2% de amplificação arcana.",
+      "description_th": "+2% เพิ่มความแรงเวทมนตร์"
+    },
+    {
+      "key": "aoe_bonus_1",
+      "node_id": 56,
+      "blessing_type": "bonus_aoe",
+      "name_ru": "Радиус заклинаний",
+      "name_en": "Area of Effect",
+      "name_zh": "作用范围",
+      "name_es": "Área de efecto",
+      "description_ru": "+50 к радиусу заклинаний.",
+      "description_en": "+50 AoE bonus.",
+      "description_zh": "+50 作用范围加成。",
+      "description_es": "+50 de área de efecto adicional.",
+      "cost": 4,
+      "value": 50.0,
+      "is_start_node": false,
+      "pos": [
+        18.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 6.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Área de Efeito",
+      "name_th": "พื้นที่ส่งผล",
+      "name_de": "Wirkungsbereich",
+      "description_de": "+50 Wirkungsbereich-Bonus.",
+      "description_pt": "+50 de bônus de área de efeito.",
+      "description_th": "+50 โบนัสพื้นที่ส่งผล"
+    },
+    {
+      "key": "spell_amp_3",
+      "node_id": 100,
+      "blessing_type": "bonus_spell_amp",
+      "name_ru": "Урон от заклинаний",
+      "name_en": "Spell Amplification",
+      "name_zh": "技能增强",
+      "name_es": "Otorga amplificaciones de hechizo.",
+      "description_ru": "+2% к урону от заклинаний.",
+      "description_en": "+2% spell amplification.",
+      "description_zh": "+2% 技能增强。",
+      "description_es": "+2 % de amplificación de hechizo.",
+      "cost": 2,
+      "value": 2.0,
+      "is_start_node": false,
+      "pos": [
+        30.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 4.0,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Amplificação Arcana",
+      "name_th": "เพิ่มความเสียหายสกิล",
+      "name_de": "Zauberverstärkung",
+      "description_de": "+2% Zauberverstärkung.",
+      "description_pt": "+2% de amplificação arcana.",
+      "description_th": "+2% เพิ่มความแรงเวทมนตร์"
+    },
+    {
+      "key": "spell_lifesteal_1",
+      "node_id": 64,
+      "blessing_type": "bonus_spell_lifesteal",
+      "name_ru": "Вампиризм заклинаниями",
+      "name_en": "Spell Lifesteal",
+      "name_zh": "技能吸血",
+      "name_es": "Robo de vida por hechizo",
+      "description_ru": "+8% к вампиризму заклинаниями.",
+      "description_en": "+8% spell lifesteal.",
+      "description_zh": "+8% 技能吸血。",
+      "description_es": "+8 % de robo de vida por hechizo.",
+      "cost": 6,
+      "value": 8.0,
+      "is_start_node": false,
+      "pos": [
+        42.0,
+        -5.0
+      ],
+      "color_rgb": [
+        186,
+        85,
+        211
+      ],
+      "size": 8.5,
+      "category_ru": null,
+      "category_en": null,
+      "category_zh": null,
+      "category_es": null,
+      "name_pt": "Roubo de Vida Arcano",
+      "name_th": "สกิลดูดพลังชีวิต",
+      "name_de": "Zauberlebensraub",
+      "description_de": "+8% Zauber-Lebensraub.",
+      "description_pt": "+8% de roubo de vida mágico.",
+      "description_th": "+8% ดูดเลือดจากเวทมนตร์"
+    }
+  ],
+  "paths": [
+    {
+      "Node1": "starting_gold_1",
+      "Node2": "shop_reroll_cost_1",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "shop_reroll_cost_1",
+      "Node2": "starting_gold_2",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "starting_gold_2",
+      "Node2": "lto_slot_1",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "lto_slot_1",
+      "Node2": "free_reroll_2",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "free_reroll_2",
+      "Node2": "starting_gold_3",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "starting_gold_3",
+      "Node2": "free_reroll_3",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "free_reroll_3",
+      "Node2": "shop_slot_1",
+      "color": [
+        218,
+        165,
+        32
+      ]
+    },
+    {
+      "Node1": "health_per_level_1",
+      "Node2": "mana_per_level_1",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "mana_per_level_1",
+      "Node2": "potion_recovery_1",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "potion_recovery_1",
+      "Node2": "starting_life_1",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "starting_life_1",
+      "Node2": "potion_recovery_2",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "potion_recovery_2",
+      "Node2": "mana_per_level_2",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "mana_per_level_2",
+      "Node2": "health_per_level_2",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "health_per_level_2",
+      "Node2": "max_life_1",
+      "color": [
+        50,
+        205,
+        50
+      ]
+    },
+    {
+      "Node1": "primary_stat_1",
+      "Node2": "primary_stat_2",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "primary_stat_2",
+      "Node2": "all_stat_1",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "all_stat_1",
+      "Node2": "starting_augment_1",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "starting_augment_1",
+      "Node2": "primary_stat_3",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "primary_stat_3",
+      "Node2": "starting_augment_2",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "starting_augment_2",
+      "Node2": "all_stat_2",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "all_stat_2",
+      "Node2": "starting_augment_3",
+      "color": [
+        255,
+        140,
+        0
+      ]
+    },
+    {
+      "Node1": "discount_amount_1",
+      "Node2": "augment_cost_1",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "augment_cost_1",
+      "Node2": "discount_amount_2",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "discount_amount_2",
+      "Node2": "life_cost_1",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "life_cost_1",
+      "Node2": "augment_cost_2",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "augment_cost_2",
+      "Node2": "discount_amount_3",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "discount_amount_3",
+      "Node2": "augment_cost_3",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "augment_cost_3",
+      "Node2": "discount_item_1",
+      "color": [
+        100,
+        149,
+        237
+      ]
+    },
+    {
+      "Node1": "luck_1",
+      "Node2": "luck_2",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "luck_2",
+      "Node2": "luck_3",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "luck_3",
+      "Node2": "legendary_augment_chance_1",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "legendary_augment_chance_1",
+      "Node2": "luck_4",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "luck_4",
+      "Node2": "luck_5",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "luck_5",
+      "Node2": "luck_6",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "luck_6",
+      "Node2": "augment_frequency_1",
+      "color": [
+        0,
+        206,
+        209
+      ]
+    },
+    {
+      "Node1": "magic_resistance_1",
+      "Node2": "movement_speed_1",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "movement_speed_1",
+      "Node2": "armor_1",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "armor_1",
+      "Node2": "evasion_1",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "evasion_1",
+      "Node2": "movement_speed_2",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "movement_speed_2",
+      "Node2": "magic_resistance_2",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "magic_resistance_2",
+      "Node2": "movement_speed_3",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "movement_speed_3",
+      "Node2": "movement_speed_pct_1",
+      "color": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "Node1": "attack_damage_1",
+      "Node2": "attack_speed_1",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "attack_speed_1",
+      "Node2": "attack_damage_2",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "attack_damage_2",
+      "Node2": "attack_range_1",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "attack_range_1",
+      "Node2": "attack_speed_2",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "attack_speed_2",
+      "Node2": "attack_damage_3",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "attack_damage_3",
+      "Node2": "attack_speed_pct_1",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "attack_speed_pct_1",
+      "Node2": "lifesteal_1",
+      "color": [
+        220,
+        20,
+        60
+      ]
+    },
+    {
+      "Node1": "cast_range_1",
+      "Node2": "spell_amp_1",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    },
+    {
+      "Node1": "spell_amp_1",
+      "Node2": "cast_range_2",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    },
+    {
+      "Node1": "cast_range_2",
+      "Node2": "cooldown_1",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    },
+    {
+      "Node1": "cooldown_1",
+      "Node2": "spell_amp_2",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    },
+    {
+      "Node1": "spell_amp_2",
+      "Node2": "aoe_bonus_1",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    },
+    {
+      "Node1": "aoe_bonus_1",
+      "Node2": "spell_amp_3",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    },
+    {
+      "Node1": "spell_amp_3",
+      "Node2": "spell_lifesteal_1",
+      "color": [
+        186,
+        85,
+        211
+      ]
+    }
+  ]
+}

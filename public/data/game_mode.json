@@ -1,0 +1,954 @@
+{
+  "name_ru": "Балаган безумия",
+  "name_en": "Midway of Madness",
+  "name_zh": "迷乱奇境",
+  "name_es": "Circo de la Locura",
+  "difficulties": [
+    {
+      "ascension_level": 0,
+      "display_level": 1,
+      "name_ru": "Клоун",
+      "name_en": "Clown",
+      "name_zh": "小丑",
+      "name_es": "Payaso",
+      "description_ru": "Добро пожаловать в «Балаган безумия»!",
+      "description_en": "Welcome to the Midway of Madness!",
+      "description_zh": "欢迎来到迷乱奇境！",
+      "description_es": "¡Te damos la bienvenida al Circo de la Locura!",
+      "enemy_bonus_damage_pct": 0.0,
+      "enemy_bonus_health_pct": 0.0,
+      "life_price": 500,
+      "eldritch_augments_enabled": false,
+      "name_pt": "Palhaço",
+      "name_th": "ตัวตลก",
+      "description_pt": "Bem-vindo ao Circo da Loucura!",
+      "description_th": "ยินดีต้อนรับสู่ลานรมณีย์กลียุค!",
+      "name_de": "Clown",
+      "description_de": "Willkommen beim Rummel des Wahnsinns!"
+    },
+    {
+      "ascension_level": 1,
+      "display_level": 2,
+      "name_ru": "Остряк",
+      "name_en": "Joker",
+      "name_zh": "王牌小丑",
+      "name_es": "Bromista",
+      "description_ru": null,
+      "description_en": "Cooldowns no longer refresh after stages and Shrines don't heal to full.",
+      "description_zh": "技能冷却时间在关卡结束后不再刷新，圣坛也不会将生命值恢复至满值。",
+      "description_es": "Cooldowns no longer refresh after stages and Shrines don't heal to full.",
+      "enemy_bonus_damage_pct": 6.0,
+      "enemy_bonus_health_pct": 9.0,
+      "life_price": 600,
+      "eldritch_augments_enabled": false,
+      "name_pt": "Coringa",
+      "name_th": "โจ๊กเกอร์",
+      "description_pt": "As recargas não são mais reiniciadas após as etapas e os santuários não curam totalmente.",
+      "description_th": "คูลดาวน์ไม่รีเซ็ตหลังจบช่วงอีกต่อไป และศาลเจ้าไม่ฟื้นฟูพลังชีวิตเต็มหลอด",
+      "name_de": "Joker",
+      "description_de": "Abklingzeiten werden nach Runden nicht mehr zurückgesetzt und Schreine heilen nicht mehr vollständig."
+    },
+    {
+      "ascension_level": 2,
+      "display_level": 3,
+      "name_ru": "Шут",
+      "name_en": "Jester",
+      "name_zh": "宫廷小丑",
+      "name_es": "Bufón",
+      "description_ru": null,
+      "description_en": "Eldritch augments and souvenirs start appearing.",
+      "description_zh": "开始出现邪异强化和纪念品。",
+      "description_es": "Eldritch augments and souvenirs start appearing.",
+      "enemy_bonus_damage_pct": 12.0,
+      "enemy_bonus_health_pct": 18.0,
+      "life_price": 700,
+      "eldritch_augments_enabled": true,
+      "name_pt": "Bobo da Corte",
+      "name_th": "เจสเตอร์",
+      "description_pt": "Aprimoramentos e lembranças Ancestrais começam a aparecer.",
+      "description_th": "ส่วนเสริมและของชำร่วยอาถรรพ์เริ่มปรากฏขึ้น",
+      "name_de": "Hofnarr",
+      "description_de": "Unheimliche Erweiterungen und Souvenirs beginnen zu erscheinen."
+    },
+    {
+      "ascension_level": 3,
+      "display_level": 4,
+      "name_ru": "Арлекин",
+      "name_en": "Harlequin",
+      "name_zh": "花衣小丑",
+      "name_es": "Arlequín",
+      "description_ru": null,
+      "description_en": "Cogliacci is even stronger. Bosses get Eldritch modifiers when reaching 50% health.",
+      "description_zh": "科里奥克奇更加强大。首领在生命值低于50%时获得邪异词缀。",
+      "description_es": "Cogliacci is even stronger. Bosses get Eldritch modifiers when reaching 50% health.",
+      "enemy_bonus_damage_pct": 18.0,
+      "enemy_bonus_health_pct": 27.0,
+      "life_price": 800,
+      "eldritch_augments_enabled": true,
+      "name_pt": "Arlequim",
+      "name_th": "ฮาร์เลควิน",
+      "description_pt": "Cogliacci fica ainda mais forte. Os chefes ganham modificadores Ancestrais ao atingir 50% de vida.",
+      "description_th": "Cogliacci แข็งแกร่งยิ่งขึ้น บอสจะได้รับตัวปรับแต่งอาถรรพ์เมื่อพลังชีวิตเหลือ 50%",
+      "name_de": "Harlekin",
+      "description_de": "Cogliacci ist noch stärker. Bosse erhalten Unheimliche Modifikatoren, wenn sie 50% Leben erreichen."
+    },
+    {
+      "ascension_level": 4,
+      "display_level": 5,
+      "name_ru": "Король кукол",
+      "name_en": "Puppet King",
+      "name_zh": "木偶王",
+      "name_es": "Rey Marioneta",
+      "description_ru": null,
+      "description_en": "Eldritch enemies spawn twice as much and have harder modifiers.",
+      "description_zh": "邪异敌人的出现频率翻倍，而且拥有更强的词缀。",
+      "description_es": "Eldritch enemies spawn twice as much and have harder modifiers.",
+      "enemy_bonus_damage_pct": 24.0,
+      "enemy_bonus_health_pct": 36.0,
+      "life_price": 800,
+      "eldritch_augments_enabled": true,
+      "name_pt": "Rei das Marionetes",
+      "name_th": "ราชาหุ่นเชิด",
+      "description_pt": "Inimigos Ancestrais aparecem duas vezes mais e têm modificadores mais difíceis.",
+      "description_th": "ศัตรูอาถรรพ์เกิดบ่อยขึ้นสองเท่าและมีตัวปรับแต่งที่ยากขึ้น",
+      "name_de": "Puppenkönig",
+      "description_de": "Unheimliche Gegner erscheinen doppelt so häufig und haben härtere Modifikatoren."
+    },
+    {
+      "ascension_level": 5,
+      "display_level": 6,
+      "is_infinite": true,
+      "name_ru": "Безумие",
+      "name_en": "Insanity",
+      "name_zh": "疯魔",
+      "name_es": "Locura",
+      "description_ru": null,
+      "description_en": "Every victory raises the difficulty for the next run endlessly.",
+      "description_zh": "每次胜利都会无休止地增加下一次的难度。",
+      "description_es": "Every victory raises the difficulty for the next run endlessly.",
+      "reduced_scaling_start_level": 5,
+      "reduced_scaling_factor": 0.333333,
+      "name_pt": "Insanidade",
+      "name_th": "วิกลจริต",
+      "description_pt": "Cada vitória aumenta a dificuldade da próxima partida indefinidamente.",
+      "description_th": "ชัยชนะแต่ละครั้งจะเพิ่มระดับความยากของรอบถัดไปอย่างไม่มีที่สิ้นสุด",
+      "name_de": "Wahnsinn",
+      "description_de": "Jeder Sieg erhöht die Schwierigkeit für den nächsten Durchlauf endlos."
+    }
+  ],
+  "item_rarities": [
+    {
+      "id": "common_item",
+      "rarity_id": 1,
+      "name_ru": "Обычная",
+      "name_en": "Common",
+      "name_zh": "普通",
+      "name_es": "Común",
+      "min_affix_level": 0,
+      "max_affix_level": 2,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 1,
+        "m_sLocName": "DarkCarnival_ItemRarity_Common",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 0,
+        "m_nMaxAffixLevel": 2
+      },
+      "name_pt": "Comum",
+      "name_th": "ธรรมดา",
+      "name_de": "Gewöhnlich"
+    },
+    {
+      "id": "uncommon_item",
+      "rarity_id": 2,
+      "name_ru": "Необычная",
+      "name_en": "Uncommon",
+      "name_zh": "罕见",
+      "name_es": "Poco común",
+      "min_affix_level": 2,
+      "max_affix_level": 3,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 2,
+        "m_sLocName": "DarkCarnival_ItemRarity_Uncommon",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 2,
+        "m_nMaxAffixLevel": 3
+      },
+      "name_pt": "Incomum",
+      "name_th": "ไม่ธรรมดา",
+      "name_de": "Ungewöhnlich"
+    },
+    {
+      "id": "rare_item",
+      "rarity_id": 3,
+      "name_ru": "Редкая",
+      "name_en": "Rare",
+      "name_zh": "稀有",
+      "name_es": "Raro",
+      "min_affix_level": 3,
+      "max_affix_level": 4,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 3,
+        "m_sLocName": "DarkCarnival_ItemRarity_Rare",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 3,
+        "m_nMaxAffixLevel": 4
+      },
+      "name_pt": "Raro",
+      "name_th": "หายาก",
+      "name_de": "Selten"
+    },
+    {
+      "id": "legendary_item",
+      "rarity_id": 4,
+      "name_ru": "Легендарная",
+      "name_en": "Legendary",
+      "name_zh": "传说",
+      "name_es": "Legendario",
+      "min_affix_level": 4,
+      "max_affix_level": 5,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 4,
+        "m_sLocName": "DarkCarnival_ItemRarity_Legendary",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 4,
+        "m_nMaxAffixLevel": 5
+      },
+      "name_pt": "Lendário",
+      "name_th": "ตำนาน",
+      "name_de": "Legendär"
+    },
+    {
+      "id": "ancient_item",
+      "rarity_id": 8,
+      "name_ru": "Древняя",
+      "name_en": "Ancient",
+      "name_zh": "远古",
+      "name_es": "Ancestro",
+      "min_affix_level": 5,
+      "max_affix_level": 6,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 8,
+        "m_sLocName": "DarkCarnival_ItemRarity_Ancient",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 5,
+        "m_nMaxAffixLevel": 6
+      },
+      "name_pt": "Ancestral",
+      "name_th": "โบราณ",
+      "name_de": "Uralt"
+    },
+    {
+      "id": "divine_item",
+      "rarity_id": 9,
+      "name_ru": "Божественная",
+      "name_en": "Divine",
+      "name_zh": "神圣",
+      "name_es": "Divino",
+      "min_affix_level": 6,
+      "max_affix_level": 7,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 9,
+        "m_sLocName": "DarkCarnival_ItemRarity_Divine",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 6,
+        "m_nMaxAffixLevel": 7
+      },
+      "name_pt": "Divino",
+      "name_th": "เทพเจ้า",
+      "name_de": "Göttlich"
+    },
+    {
+      "id": "immortal_item",
+      "rarity_id": 10,
+      "name_ru": "Бессмертная",
+      "name_en": "Immortal",
+      "name_zh": "不朽",
+      "name_es": "Inmortal",
+      "min_affix_level": 7,
+      "max_affix_level": 1000,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 10,
+        "m_sLocName": "DarkCarnival_ItemRarity_Immortal",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 7,
+        "m_nMaxAffixLevel": 1000
+      },
+      "name_pt": "Imortal",
+      "name_th": "อมตะ",
+      "name_de": "Unsterblich"
+    },
+    {
+      "id": "eldritch_item",
+      "rarity_id": 6,
+      "name_ru": "Жуткая",
+      "name_en": "Eldritch",
+      "name_zh": "邪异",
+      "name_es": "Sobrenatural",
+      "min_affix_level": 0,
+      "max_affix_level": 0,
+      "roll_weight": 1,
+      "raw": {
+        "m_unItemRarityID": 6,
+        "m_sLocName": "DarkCarnival_ItemRarity_Eldritch",
+        "m_flDefaultItemRollWeight": 1,
+        "m_nMinAffixLevel": 0,
+        "m_nMaxAffixLevel": 0
+      },
+      "name_pt": "Sombrio",
+      "name_th": "อาถรรพ์",
+      "name_de": "Unheimlich"
+    }
+  ],
+  "eldritch_modifiers": [
+    {
+      "id": "eldritch_move_speed",
+      "modifier_id": 85,
+      "description_ru": "Скорость передвижения: -3%",
+      "description_en": "Lose 3% Movement Speed.",
+      "description_zh": "失去3%移动速度。",
+      "description_es": "Pierdes un 3 % de velocidad de movimiento.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE": -3.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 85,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE": -3.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE": 0.0
+        }
+      },
+      "description_pt": "Perde 3% de velocidade de movimento.",
+      "description_th": "ลดความเร็วเคลื่อนที่ 3%",
+      "description_de": "Verliere 3% Bewegungstempo."
+    },
+    {
+      "id": "eldritch_attack_damage",
+      "modifier_id": 86,
+      "description_ru": "Базовый урон от атак: -6%",
+      "description_en": "Lose 6% Base Attack Damage.",
+      "description_zh": "失去6%基础攻击力。",
+      "description_es": "Pierdes 6 % de daño de ataque base.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE": -6.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 86,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE": -6.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE": 0.0
+        }
+      },
+      "description_pt": "Perde 6% de dano de ataque base.",
+      "description_th": "ลดพลังโจมตีพื้นฐาน 6%",
+      "description_de": "Verliere 6% Grundangriffsschaden."
+    },
+    {
+      "id": "eldritch_spell_amplification",
+      "modifier_id": 87,
+      "description_ru": "Урон от заклинаний: -4%",
+      "description_en": "Lose 4% Spell Amplification.",
+      "description_zh": "失去4%技能增强。",
+      "description_es": "Pierdes 4 % de amplificación de hechizo.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": -4.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 87,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": -4.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": 0.0
+        }
+      },
+      "description_pt": "Perde 4% de amplificação arcana.",
+      "description_th": "ลดการเพิ่มพลังเวท 4%",
+      "description_de": "Verliere 4% Zauberverstärkung."
+    },
+    {
+      "id": "eldritch_attack_speed",
+      "modifier_id": 88,
+      "description_ru": "Скорость атаки: -5%",
+      "description_en": "Lose 5% Attack Speed.",
+      "description_zh": "失去5%攻击速度。",
+      "description_es": "Pierdes 5 % de velocidad de ataque.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE": -5.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 88,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE": -5.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE": 0.0
+        }
+      },
+      "description_pt": "Perde 5 de velocidade de ataque.",
+      "description_th": "ลดความเร็วโจมตี 5",
+      "description_de": "Verliere 5% Angriffstempo."
+    },
+    {
+      "id": "eldritch_max_health",
+      "modifier_id": 89,
+      "description_ru": "Макс. здоровье: -7%",
+      "description_en": "Lose 7% Max Health.",
+      "description_zh": "失去7%最大生命值。",
+      "description_es": "Pierdes 7 % de vida máxima.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE": -7.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 89,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE": -7.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE": 0.0
+        }
+      },
+      "description_pt": "Perde 7% de vida máxima.",
+      "description_th": "ลดพลังชีวิตสูงสุด 7%",
+      "description_de": "Verliere 7% max. Leben."
+    },
+    {
+      "id": "eldritch_max_mana",
+      "modifier_id": 90,
+      "description_ru": "Макс. мана: -7%",
+      "description_en": "Lose 7% Max Mana.",
+      "description_zh": "失去7%最大魔法值。",
+      "description_es": "Pierdes un 7 % de maná máximo.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE": -7.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 90,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE": -7.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE": 0.0
+        }
+      },
+      "description_pt": "Perde 7% de mana máxima.",
+      "description_th": "ลดมานาสูงสุด 7%",
+      "description_de": "Verliere 7% max. Mana."
+    },
+    {
+      "id": "eldritch_item_gold_cost",
+      "modifier_id": 91,
+      "description_ru": "Цены в лавке: +3%",
+      "description_en": "Shop items cost 3% more Gold.",
+      "description_zh": "商店物品的金钱价格增加3%。",
+      "description_es": "Los objetos de la tienda cuestan un 3 % más de oro.",
+      "game_mode_attributes": {
+        "EDarkCarnivalGameModeAttribute_ItemCostIncrease": 3.0
+      },
+      "modifier_functions": {},
+      "raw": {
+        "m_unGameModeModifierID": 91,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapGameModeAttributes": {
+          "EDarkCarnivalGameModeAttribute_ItemCostIncrease": 3.0
+        },
+        "m_mapGameModeAttributesPerAscension": {
+          "EDarkCarnivalGameModeAttribute_ItemCostIncrease": 0.0
+        }
+      },
+      "description_pt": "Itens da loja custam 3% mais ouro.",
+      "description_th": "ไอเท็มในร้านค้าราคาแพงขึ้น 3%",
+      "description_de": "Gegenstände im Laden kosten 3% mehr Gold."
+    },
+    {
+      "id": "eldritch_augment_move_speed",
+      "modifier_id": 92,
+      "description_ru": "Скорость передвижения: -4 / -8 / -12 / -16 / -20",
+      "description_en": "MOVEMENT SPEED: -4 / -8 / -12 / -16 / -20",
+      "description_zh": "移动速度：-4 / -8 / -12 / -16 / -20",
+      "description_es": "VELOCIDAD DE MOVIMIENTO: -4 / -8 / -12 / -16 / -20",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT": -4.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 92,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT": -4.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT": -4.0
+        }
+      },
+      "description_pt": "VELOCIDADE DE MOVIMENTO: -4 / -8 / -12 / -16 / -20",
+      "description_th": "ความเร็วเคลื่อนที่: -4 / -8 / -12 / -16 / -20",
+      "description_de": "BEWEGUNGSTEMPO: -4 / -8 / -12 / -16 / -20"
+    },
+    {
+      "id": "eldritch_augment_attack_damage",
+      "modifier_id": 93,
+      "description_ru": "Урон от атак: -5 / -10 / -15 / -20 / -25",
+      "description_en": "DAMAGE: -5 / -10 / -15 / -20 / -25",
+      "description_zh": "攻击力：-5 / -10 / -15 / -20 / -25",
+      "description_es": "DAÑO: -5 / -10 / -15 / -20 / -25",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE": -5.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 93,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE": -5.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE": -5.0
+        }
+      },
+      "description_pt": "DANO: -5 / -10 / -15 / -20 / -25",
+      "description_th": "พลังโจมตี: -5 / -10 / -15 / -20 / -25",
+      "description_de": "SCHADEN: -5 / -10 / -15 / -20 / -25"
+    },
+    {
+      "id": "eldritch_augment_spell_amplification",
+      "modifier_id": 94,
+      "description_ru": "Урон от заклинаний: -1% / -2% / -3% / -4% / -5%",
+      "description_en": "SPELL AMPLIFICATION: -1% / -2% / -3% / -4% / -5%",
+      "description_zh": "技能增强：-1% / -2% / -3% / -4% / -5%",
+      "description_es": "AMPLIFICACIÓN DE HECHIZO: -1% / -2% / -3% / -4% / -5%",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": -1.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 94,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": -1.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE": -1.0
+        }
+      },
+      "description_pt": "AMPLIFICAÇÃO ARCANA: -1% / -2% / -3% / -4% / -5%",
+      "description_th": "เพิ่มพลังเวท: -1% / -2% / -3% / -4% / -5%",
+      "description_de": "ZAUBERVERSTÄRKUNG: -1% / -2% / -3% / -4% / -5%"
+    },
+    {
+      "id": "eldritch_augment_attack_speed",
+      "modifier_id": 95,
+      "description_ru": "Скорость атаки: -5 / -10 / -15 / -20 / -25",
+      "description_en": "ATTACK SPEED: -5 / -10 / -15 / -20 / -25",
+      "description_zh": "攻击速度：-5 / -10 / -15 / -20 / -25",
+      "description_es": "VELOCIDAD DE ATAQUE: -5 / -10 / -15 / -20 / -25",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT": -5.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 95,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT": -5.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT": -5.0
+        }
+      },
+      "description_pt": "VELOCIDADE DE ATAQUE: -5 / -10 / -15 / -20 / -25",
+      "description_th": "ความเร็วโจมตี: -5 / -10 / -15 / -20 / -25",
+      "description_de": "ANGRIFFSTEMPO: -5 / -10 / -15 / -20 / -25"
+    },
+    {
+      "id": "eldritch_augment_max_health",
+      "modifier_id": 96,
+      "description_ru": "Здоровье: -30 / -60 / -90 / -120 / -150",
+      "description_en": "HEALTH: -30 / -60 / -90 / -120 / -150",
+      "description_zh": "生命：-30 / -60 / -90 / -120 / -150",
+      "description_es": "VIDA: -30 / -60 / -90 / -120 / -150",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_HEALTH_BONUS": -30.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 96,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_HEALTH_BONUS": -30.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_HEALTH_BONUS": -30.0
+        }
+      },
+      "description_pt": "VIDA: -30 / -60 / -90 / -120 / -150",
+      "description_th": "พลังชีวิต: -30 / -60 / -90 / -120 / -150",
+      "description_de": "LEBEN: -30 / -60 / -90 / -120 / -150"
+    },
+    {
+      "id": "eldritch_augment_max_mana",
+      "modifier_id": 97,
+      "description_ru": "Мана: -30 / -60 / -90 / -120 / -150",
+      "description_en": "MANA: -30 / -60 / -90 / -120 / -150",
+      "description_zh": "魔法：-30 / -60 / -90 / -120 / -150",
+      "description_es": "MANÁ: -30 / -60 / -90 / -120 / -150",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_MANA_BONUS": -30.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 97,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_MANA_BONUS": -30.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_MANA_BONUS": -30.0
+        }
+      },
+      "description_pt": "MANA: -30 / -60 / -90 / -120 / -150",
+      "description_th": "มานา: -30 / -60 / -90 / -120 / -150",
+      "description_de": "MANA: -30 / -60 / -90 / -120 / -150"
+    },
+    {
+      "id": "eldritch_augment_item_gold_cost",
+      "modifier_id": 98,
+      "description_ru": "Цены в лавке: +1% / +2% / +3% / +4% / +5%",
+      "description_en": "SHOP ITEM COST: +1% / +2% / +3% / +4% / +5%",
+      "description_zh": "商店物品价格：+1% / +2% / +3% / +4% / +5%",
+      "description_es": "COSTE DE LOS OBJETOS DE LA TIENDA: +1 / +2 / +3 / +4 / +5 %",
+      "game_mode_attributes": {
+        "EDarkCarnivalGameModeAttribute_ItemCostIncrease": 1.0
+      },
+      "modifier_functions": {},
+      "raw": {
+        "m_unGameModeModifierID": 98,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapGameModeAttributes": {
+          "EDarkCarnivalGameModeAttribute_ItemCostIncrease": 1.0
+        },
+        "m_mapGameModeAttributesPerRarity": {
+          "EDarkCarnivalGameModeAttribute_ItemCostIncrease": 1.0
+        }
+      },
+      "description_pt": "CUSTO DOS ITENS DA LOJA: +1% / +2% / +3% / +4% / +5%",
+      "description_th": "ราคาไอเท็มร้านค้า: +1% / +2% / +3% / +4% / +5%",
+      "description_de": "LADENPREISE: +1% / +2% / +3% / +4% / +5%"
+    },
+    {
+      "id": "eldritch_strength",
+      "modifier_id": 99,
+      "description_ru": "Сила: -6",
+      "description_en": "Lose 6 Strength.",
+      "description_zh": "失去6点力量。",
+      "description_es": "Pierdes 6 de fuerza.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -6.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 99,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -6.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": 0.0
+        }
+      },
+      "description_pt": "Perde 6 de Força.",
+      "description_th": "ลด Strength 6",
+      "description_de": "Verliere 6 Stärke."
+    },
+    {
+      "id": "eldritch_agility",
+      "modifier_id": 100,
+      "description_ru": "Ловкость: -6",
+      "description_en": "Lose 6 Agility.",
+      "description_zh": "失去6点敏捷。",
+      "description_es": "Pierdes 6 de agilidad.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -6.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 100,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -6.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": 0.0
+        }
+      },
+      "description_pt": "Perde 6 de Agilidade.",
+      "description_th": "ลด Agility 6",
+      "description_de": "Verliere 6 Beweglichkeit."
+    },
+    {
+      "id": "eldritch_intellect",
+      "modifier_id": 101,
+      "description_ru": "Интеллект: -6",
+      "description_en": "Lose 6 Intelligence.",
+      "description_zh": "失去6点智力。",
+      "description_es": "Pierdes 6 de inteligencia.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -6.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 101,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -6.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": 0.0
+        }
+      },
+      "description_pt": "Perde 6 de Inteligência.",
+      "description_th": "ลด Intelligence 6",
+      "description_de": "Verliere 6 Intelligenz."
+    },
+    {
+      "id": "eldritch_all_stats",
+      "modifier_id": 102,
+      "description_ru": "Все атрибуты: -3",
+      "description_en": "Lose 3 All Stats.",
+      "description_zh": "失去3点全属性。",
+      "description_es": "Pierdes 3 de todos los atributos.",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -3.0,
+        "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -3.0,
+        "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -3.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 102,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -3.0,
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -3.0,
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -3.0
+        },
+        "m_mapModifierFunctionsPerAscension": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": 0.0,
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": 0.0,
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": 0.0
+        }
+      },
+      "description_pt": "Perde 3 em todos os atributos.",
+      "description_th": "ลดทุกคุณสมบัติ 3",
+      "description_de": "Verliere 3 auf alle Attribute."
+    },
+    {
+      "id": "eldritch_augment_strength",
+      "modifier_id": 103,
+      "description_ru": "Сила: -3 / -6 / -9 / -12 / -15",
+      "description_en": "STRENGTH: -3 / -6 / -9 / -12 / -15",
+      "description_zh": "力量：-3 / -6 / -9 / -12 / -15",
+      "description_es": "FUERZA: -3 / -6 / -9 / -12 / -15",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -3.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 103,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -3.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -3.0
+        }
+      },
+      "description_pt": "FORÇA: -3 / -6 / -9 / -12 / -15",
+      "description_th": "ความแข็งแกร่ง: -3 / -6 / -9 / -12 / -15",
+      "description_de": "STÄRKE: -3 / -6 / -9 / -12 / -15"
+    },
+    {
+      "id": "eldritch_augment_agility",
+      "modifier_id": 104,
+      "description_ru": "Ловкость: -3 / -6 / -9 / -12 / -15",
+      "description_en": "AGILITY: -3 / -6 / -9 / -12 / -15",
+      "description_zh": "敏捷：-3 / -6 / -9 / -12 / -15",
+      "description_es": "AGILIDAD: -3 / -6 / -9 / -12 / -15",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -3.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 104,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -3.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -3.0
+        }
+      },
+      "description_pt": "AGILIDADE: -3 / -6 / -9 / -12 / -15",
+      "description_th": "ความคล่องแคล่ว: -3 / -6 / -9 / -12 / -15",
+      "description_de": "BEWEGLICHKEIT: -3 / -6 / -9 / -12 / -15"
+    },
+    {
+      "id": "eldritch_augment_intellect",
+      "modifier_id": 105,
+      "description_ru": "Интеллект: -3 / -6 / -9 / -12 / -15",
+      "description_en": "INTELLIGENCE: -3 / -6 / -9 / -12 / -15",
+      "description_zh": "智力：-3 / -6 / -9 / -12 / -15",
+      "description_es": "INTELIGENCIA: -3 / -6 / -9 / -12 / -15",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -3.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 105,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -3.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -3.0
+        }
+      },
+      "description_pt": "INTELIGÊNCIA: -3 / -6 / -9 / -12 / -15",
+      "description_th": "สติปัญญา: -3 / -6 / -9 / -12 / -15",
+      "description_de": "INTELLIGENZ: -3 / -6 / -9 / -12 / -15"
+    },
+    {
+      "id": "eldritch_augment_all_stats",
+      "modifier_id": 106,
+      "description_ru": "Все атрибуты: -2 / -4 / -6 / -8 / -10",
+      "description_en": "ALL STATS: -2 / -4 / -6 / -8 / -10",
+      "description_zh": "全属性：-2 / -4 / -6 / -8 / -10",
+      "description_es": "TODOS LOS ATRIBUTOS: -2 / -4 / -6 / -8 / -10",
+      "game_mode_attributes": {},
+      "modifier_functions": {
+        "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -2.0,
+        "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -2.0,
+        "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -2.0
+      },
+      "raw": {
+        "m_unGameModeModifierID": 106,
+        "m_eModifierType": "ModifierTypeEldritch",
+        "m_eEldritchSource": "EldritchSourceAugment",
+        "m_bHidden": true,
+        "m_nRequiredAscension": 2,
+        "m_mapModifierFunctions": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -2.0,
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -2.0,
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -2.0
+        },
+        "m_mapModifierFunctionsPerRarity": {
+          "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS": -2.0,
+          "MODIFIER_PROPERTY_STATS_AGILITY_BONUS": -2.0,
+          "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS": -2.0
+        }
+      },
+      "description_pt": "TODOS OS ATRIBUTOS: -2 / -4 / -6 / -8 / -10",
+      "description_th": "ทุกคุณสมบัติ: -2 / -4 / -6 / -8 / -10",
+      "description_de": "ALLE ATTRIBUTE: -2 / -4 / -6 / -8 / -10"
+    }
+  ],
+  "cogs_rewards": {
+    "per_star": 1,
+    "first_form": 16,
+    "second_form": 16,
+    "ascension_unlock": 100,
+    "difficulty_bonus_pct_per_level": 10.0
+  },
+  "shop_summary": {
+    "base_legendary_affix_chance": 0.01,
+    "escalating_legendary_affix_chance": 0.002,
+    "rare_affix_chance": 0.08,
+    "uncommon_affix_chance": 0.3,
+    "reroll_starting_cost": 75,
+    "reroll_escalating_cost": 15,
+    "life_price": 500,
+    "life_price_per_ascension": 100,
+    "life_max_price": 800,
+    "starting_respawns": 2,
+    "default_affix_gold_costs": [
+      250,
+      500,
+      800,
+      1200
+    ]
+  },
+  "name_de": "Rummel des Wahnsinns"
+}
