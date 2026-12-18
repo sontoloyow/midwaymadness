@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import { useWikiData } from '../../context/WikiDataContext';
 import { useI18n } from '../../context/I18nContext';
+import { useItemTooltip } from '../../context/ItemTooltipContext';
 import { ItemIcon } from '../ItemIcon';
 import { formatGold, wrColorClass } from '../../utils/formatters';
 
@@ -24,6 +25,7 @@ export const ItemPickerModal: React.FC<ItemPickerModalProps> = ({
 }) => {
   const { data, heroById, itemById, getHeroItemStat } = useWikiData();
   const { t } = useI18n();
+  const tooltip = useItemTooltip();
 
   const [query, setQuery] = useState('');
   const [filterScope, setFilterScope] = useState<'pool' | 'antiques' | 'end' | 'all'>(
@@ -214,6 +216,8 @@ export const ItemPickerModal: React.FC<ItemPickerModalProps> = ({
                     onSelect(it.id);
                     if (mode === 'slot') onClose();
                   }}
+                  onMouseEnter={(e) => tooltip?.showTooltip(it.id, e.currentTarget)}
+                  onMouseLeave={() => tooltip?.hideTooltip(it.id)}
                   style={{
                     display: 'flex',
                     flexDirection: 'column',

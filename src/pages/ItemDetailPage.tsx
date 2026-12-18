@@ -118,7 +118,8 @@ export const ItemDetailPage: React.FC = () => {
         {statEntries.length > 0 && (
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 12 }}>
             {statEntries.map(([key, label]) => {
-              const val = item.values?.[key];
+              const raw = item.values?.[key];
+              const val = raw && typeof raw === 'object' ? raw.value : raw;
               if (val == null || val === '0' || val === 0) return null;
               const isPct = item.stat_pct_keys?.includes(key);
               return (

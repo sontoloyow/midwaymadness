@@ -654,11 +654,14 @@ export function recommendEndItems(
   return candidates.slice(0, 12);
 }
 
-function numVal(v: string | number | undefined): number {
+function numVal(v: string | number | { value?: string | number } | undefined): number {
   if (typeof v === 'number') return Number.isFinite(v) ? v : 0;
   if (typeof v === 'string') {
     const parsed = parseFloat(v.split(' ')[0]);
     return Number.isFinite(parsed) ? parsed : 0;
+  }
+  if (v && typeof v === 'object' && v.value !== undefined) {
+    return numVal(v.value);
   }
   return 0;
 }

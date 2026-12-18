@@ -1,11 +1,13 @@
 import React from 'react';
 import { useWikiData } from '../context/WikiDataContext';
+import { useItemHover } from '../context/ItemTooltipContext';
 
 interface ItemIconProps {
   itemId: string;
   size?: 'xs' | 'sm' | 'md' | 'lg';
   className?: string;
   title?: string;
+  disableTooltip?: boolean;
 }
 
 export const ItemIcon: React.FC<ItemIconProps> = ({
@@ -13,8 +15,10 @@ export const ItemIcon: React.FC<ItemIconProps> = ({
   size = 'md',
   className = '',
   title,
+  disableTooltip = false,
 }) => {
   const { itemById, getIcon } = useWikiData();
+  const hoverProps = useItemHover(disableTooltip ? null : itemId);
   const item = itemById[itemId];
   const src = getIcon('items', itemId);
   const isAntique = item?.category === 'antique';
@@ -40,7 +44,8 @@ export const ItemIcon: React.FC<ItemIconProps> = ({
           fontSize: 10,
           color: 'var(--text-muted)',
         }}
-        title={title ?? item?.name_en ?? itemId}
+        title={disableTooltip ? (title ?? item?.name_en ?? itemId) : undefined}
+        {...hoverProps}
       >
         ?
       </div>
@@ -51,10 +56,11 @@ export const ItemIcon: React.FC<ItemIconProps> = ({
     <img
       src={src}
       alt={item?.name_en ?? itemId}
-      title={title ?? item?.name_en ?? itemId}
+      title={disableTooltip ? (title ?? item?.name_en ?? itemId) : undefined}
       className={`item-thumb ${isAntique ? 'antique' : ''} ${className}`}
       style={dims}
       loading="lazy"
+      {...hoverProps}
     />
   );
 };

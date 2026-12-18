@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { WikiDataProvider, useWikiData } from './context/WikiDataContext';
 import { I18nProvider, useI18n } from './context/I18nContext';
 import { LiveBuildProvider } from './context/LiveBuildContext';
+import { ItemTooltipProvider } from './context/ItemTooltipContext';
 import { Navbar } from './components/Navbar';
 import { GlobalSearch } from './components/GlobalSearch';
 import { HomePage } from './pages/HomePage';
@@ -88,9 +89,11 @@ export const App: React.FC = () => {
     <BrowserRouter>
       <I18nProvider>
         <WikiDataProvider>
-          <LiveBuildProvider>
-            <AppShell />
-          </LiveBuildProvider>
+          <ItemTooltipProvider>
+            <LiveBuildProvider>
+              <AppShell />
+            </LiveBuildProvider>
+          </ItemTooltipProvider>
         </WikiDataProvider>
       </I18nProvider>
     </BrowserRouter>

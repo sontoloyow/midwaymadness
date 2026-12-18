@@ -34,7 +34,7 @@ export interface HeroAbility {
   is_innate?: boolean;
   is_talent?: boolean;
   is_dc_override?: boolean;
-  values?: Record<string, string | number>;
+  values?: Record<string, string | number | { value?: string | number }>;
 }
 
 export interface WikiHero {
@@ -86,7 +86,7 @@ export interface WikiItem {
   mana_cost?: string | number | number[] | null;
   damage_type?: string | null;
   texture?: string | null;
-  values?: Record<string, string | number>;
+  values?: Record<string, string | number | { value?: string | number }>;
   stat_labels_en?: Record<string, string>;
   stat_pct_keys?: string[];
   description_stat_keys?: string[];
@@ -108,7 +108,7 @@ export interface WikiSouvenir {
   affix_ids?: string[];
   cooldown?: string | number | null;
   mana_cost?: string | number | null;
-  values?: Record<string, string | number>;
+  values?: Record<string, string | number | { value?: string | number }>;
   stats?: Record<string, unknown>;
   texture?: string | null;
 }

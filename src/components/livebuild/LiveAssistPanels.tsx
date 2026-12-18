@@ -3,6 +3,7 @@ import { Activity, Compass, Coins, ShoppingCart, Sparkles, Zap } from 'lucide-re
 import { useWikiData } from '../../context/WikiDataContext';
 import { useI18n } from '../../context/I18nContext';
 import { useLiveBuild } from '../../context/LiveBuildContext';
+import { useItemTooltip } from '../../context/ItemTooltipContext';
 import { ItemIcon } from '../ItemIcon';
 import { formatGold, wrColorClass } from '../../utils/formatters';
 import {
@@ -31,6 +32,7 @@ export const LiveAssistPanels: React.FC<LiveAssistPanelsProps> = ({ solution }) 
   } = useLiveBuild();
 
   const hero = heroId ? heroById[heroId] : null;
+  const tooltip = useItemTooltip();
   const goldNum = currentGold.trim() !== '' && !Number.isNaN(Number(currentGold)) ? Number(currentGold) : null;
 
   const roundInfo = useMemo(() => {
@@ -110,9 +112,13 @@ export const LiveAssistPanels: React.FC<LiveAssistPanelsProps> = ({ solution }) 
                     gap: 8,
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+                  <div
+                    style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}
+                    onMouseEnter={(e) => tooltip?.showTooltip(c.itemId, e.currentTarget)}
+                    onMouseLeave={() => tooltip?.hideTooltip(c.itemId)}
+                  >
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <ItemIcon itemId={c.itemId} size="md" />
+                      <ItemIcon itemId={c.itemId} size="md" disableTooltip />
                       <div>
                         <div style={{ fontWeight: 700, fontSize: 13.5, color: 'var(--gold-bright)' }}>
                           {target?.name_en ?? c.itemId}
@@ -214,8 +220,12 @@ export const LiveAssistPanels: React.FC<LiveAssistPanelsProps> = ({ solution }) 
                     gap: 8,
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <ItemIcon itemId={rec.itemId} size="md" />
+                  <div
+                    style={{ display: 'flex', alignItems: 'center', gap: 10 }}
+                    onMouseEnter={(e) => tooltip?.showTooltip(rec.itemId, e.currentTarget)}
+                    onMouseLeave={() => tooltip?.hideTooltip(rec.itemId)}
+                  >
+                    <ItemIcon itemId={rec.itemId} size="md" disableTooltip />
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div
                         style={{
@@ -393,6 +403,8 @@ export const LiveAssistPanels: React.FC<LiveAssistPanelsProps> = ({ solution }) 
                     return (
                       <tr
                         key={row.itemId}
+                        onMouseEnter={(e) => tooltip?.showTooltip(row.itemId, e.currentTarget)}
+                        onMouseLeave={() => tooltip?.hideTooltip(row.itemId)}
                         style={
                           affordable
                             ? { background: 'rgba(52, 211, 153, 0.08)' }

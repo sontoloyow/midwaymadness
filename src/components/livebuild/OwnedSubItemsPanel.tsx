@@ -3,6 +3,7 @@ import { AlertTriangle, Backpack, Minus, Plus, Search, Trash2, X } from 'lucide-
 import { useWikiData } from '../../context/WikiDataContext';
 import { useI18n } from '../../context/I18nContext';
 import { useLiveBuild } from '../../context/LiveBuildContext';
+import { useItemTooltip } from '../../context/ItemTooltipContext';
 import { ItemIcon } from '../ItemIcon';
 import { formatGold } from '../../utils/formatters';
 import type { LiveBuildSolution } from '../../utils/recipeEngine';
@@ -56,6 +57,7 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
   const { data, itemById } = useWikiData();
   const { t } = useI18n();
   const { ownedInventory, addOwnedItem, setOwnedQty } = useLiveBuild();
+  const tooltip = useItemTooltip();
   const [basicSearchQuery, setBasicSearchQuery] = useState('');
 
   const ownedEntries = Object.entries(ownedInventory)
@@ -226,6 +228,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                 return (
                   <div
                     key={itemId}
+                    onMouseEnter={(e) => tooltip?.showTooltip(itemId, e.currentTarget)}
+                    onMouseLeave={() => tooltip?.hideTooltip(itemId)}
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
@@ -359,6 +363,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                         key={it.id}
                         type="button"
                         onClick={() => addOwnedItem(it.id, 1)}
+                        onMouseEnter={(e) => tooltip?.showTooltip(it.id, e.currentTarget)}
+                        onMouseLeave={() => tooltip?.hideTooltip(it.id)}
                         style={{
                           display: 'inline-flex',
                           alignItems: 'center',
@@ -446,6 +452,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                     return (
                       <div
                         key={itemId}
+                        onMouseEnter={(e) => tooltip?.showTooltip(itemId, e.currentTarget)}
+                        onMouseLeave={() => tooltip?.hideTooltip(itemId)}
                         style={{
                           display: 'inline-flex',
                           alignItems: 'center',
@@ -524,6 +532,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                     return (
                       <span
                         key={cov.itemId}
+                        onMouseEnter={(e) => tooltip?.showTooltip(cov.itemId, e.currentTarget)}
+                        onMouseLeave={() => tooltip?.hideTooltip(cov.itemId)}
                         style={{
                           display: 'inline-flex',
                           alignItems: 'center',
@@ -581,6 +591,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                   return (
                     <div
                       key={sub.itemId}
+                      onMouseEnter={(e) => tooltip?.showTooltip(sub.itemId, e.currentTarget)}
+                      onMouseLeave={() => tooltip?.hideTooltip(sub.itemId)}
                       style={{
                         display: 'flex',
                         flexDirection: 'column',
@@ -599,8 +611,12 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                           gap: 8,
                         }}
                       >
-                        <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}>
-                          <ItemIcon itemId={sub.itemId} size="sm" />
+                        <div
+                          style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}
+                          onMouseEnter={(e) => tooltip?.showTooltip(sub.itemId, e.currentTarget)}
+                          onMouseLeave={() => tooltip?.hideTooltip(sub.itemId)}
+                        >
+                          <ItemIcon itemId={sub.itemId} size="sm" disableTooltip />
                           <div style={{ minWidth: 0 }}>
                             <div
                               style={{
@@ -666,10 +682,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                                 key={c.itemId}
                                 type="button"
                                 onClick={() => addOwnedItem(c.itemId, 1)}
-                                title={t(
-                                  `Klik untuk +1 ${compItem?.name_en ?? c.itemId}`,
-                                  `Click to add +1 ${compItem?.name_en ?? c.itemId}`
-                                )}
+                                onMouseEnter={(e) => tooltip?.showTooltip(c.itemId, e.currentTarget)}
+                                onMouseLeave={() => tooltip?.hideTooltip(c.itemId)}
                                 style={{
                                   display: 'inline-flex',
                                   alignItems: 'center',
@@ -725,6 +739,8 @@ export const OwnedSubItemsPanel: React.FC<OwnedSubItemsPanelProps> = ({
                   return (
                     <div
                       key={sub.itemId}
+                      onMouseEnter={(e) => tooltip?.showTooltip(sub.itemId, e.currentTarget)}
+                      onMouseLeave={() => tooltip?.hideTooltip(sub.itemId)}
                       style={{
                         display: 'flex',
                         alignItems: 'center',

@@ -2,6 +2,7 @@ import React from 'react';
 import { Check, Sparkles } from 'lucide-react';
 import { useWikiData } from '../../context/WikiDataContext';
 import { useI18n } from '../../context/I18nContext';
+import { useItemHover } from '../../context/ItemTooltipContext';
 import { ItemIcon } from '../ItemIcon';
 import { formatGold } from '../../utils/formatters';
 import type { ResolvedRecipeNode } from '../../utils/recipeEngine';
@@ -21,6 +22,7 @@ export const RecipeTreeView: React.FC<RecipeTreeViewProps> = ({
   const { t } = useI18n();
   const item = itemById[node.itemId];
   const isRoot = depth === 0;
+  const hoverProps = useItemHover(isRoot ? null : node.itemId);
 
   const statusClass = node.ownedDirectly
     ? 'owned'
@@ -37,15 +39,11 @@ export const RecipeTreeView: React.FC<RecipeTreeViewProps> = ({
           type="button"
           className={`recipe-tree-node ${statusClass}`}
           onClick={() => onToggleOwned(node.itemId, node.ownedDirectly ? -1 : 1)}
-          title={
-            node.ownedDirectly
-              ? t('Klik untuk hapus 1 dari item yang dimiliki', 'Click to remove 1 from owned')
-              : t('Klik untuk tandai sudah punya item ini', 'Click to mark this sub-item as owned')
-          }
           style={{ width: '100%', justifyContent: 'space-between' }}
+          {...hoverProps}
         >
           <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minWidth: 0 }}>
-            <ItemIcon itemId={node.itemId} size="xs" />
+            <ItemIcon itemId={node.itemId} size="xs" disableTooltip />
             <span
               style={{
                 fontWeight: 600,

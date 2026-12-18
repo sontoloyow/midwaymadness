@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, ChevronDown, ChevronUp, Plus, Target, X } from '
 import { useWikiData } from '../../context/WikiDataContext';
 import { useI18n } from '../../context/I18nContext';
 import { useLiveBuild } from '../../context/LiveBuildContext';
+import { useItemTooltip } from '../../context/ItemTooltipContext';
 import { ItemIcon } from '../ItemIcon';
 import { RecipeTreeView } from './RecipeTreeView';
 import { formatGold, wrColorClass } from '../../utils/formatters';
@@ -29,6 +30,7 @@ export const TargetSlotsGrid: React.FC<TargetSlotsGridProps> = ({
   } = useLiveBuild();
 
   const [collapsed, setCollapsed] = useState<Record<number, boolean>>({});
+  const tooltip = useItemTooltip();
   const hero = heroId ? heroById[heroId] : null;
   const poolSet = hero
     ? new Set([...(hero.pools.items ?? []), ...(hero.pools.antiques ?? [])])
@@ -200,14 +202,17 @@ export const TargetSlotsGrid: React.FC<TargetSlotsGridProps> = ({
               </div>
 
               {/* Item identity */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+              <div
+                style={{ display: 'flex', alignItems: 'center', gap: 10 }}
+                onMouseEnter={(e) => tooltip?.showTooltip(item.id, e.currentTarget)}
+                onMouseLeave={() => tooltip?.hideTooltip(item.id)}
+              >
                 <button
                   type="button"
                   onClick={() => onOpenPickerForSlot(slot.slotIndex)}
                   style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer' }}
-                  title={t('Ganti item slot ini', 'Change item for this slot')}
                 >
-                  <ItemIcon itemId={item.id} size="md" />
+                  <ItemIcon itemId={item.id} size="md" disableTooltip />
                 </button>
                 <div style={{ minWidth: 0, flex: 1 }}>
                   <div
